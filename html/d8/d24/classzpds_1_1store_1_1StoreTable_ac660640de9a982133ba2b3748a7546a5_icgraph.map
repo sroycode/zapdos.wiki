@@ -1,8 +1,0 @@
-<map id="zpds::store::StoreTable::GetKey" name="zpds::store::StoreTable::GetKey">
-<area shape="rect" id="node2" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#ac4ee5e49e66ef0da4e8ffb2081e5013c" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::GetOne" alt="" coords="240,5,398,44"/>
-<area shape="rect" id="node3" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#a4bfc8c16eeaca5d04b55828bec312a5f" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::GetMany" alt="" coords="240,68,398,107"/>
-<area shape="rect" id="node4" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#acf0afee570021cc987e68d5c8d580305" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::GetSecondaryValue" alt="" coords="211,131,427,169"/>
-<area shape="rect" id="node5" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#a1812c10b1471533f93110a5c4648c03b" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::AddRecord" alt="" coords="237,193,401,232"/>
-<area shape="rect" id="node6" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#a9aad25e03c6259d988fa710de6fd6282" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::DelRecord" alt="" coords="239,256,399,295"/>
-<area shape="rect" id="node7" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#aaa4c741cd7d7f80f31467fbaa4fd6d3f" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::GetKeysFromIndex" alt="" coords="213,319,425,357"/>
-</map>

@@ -1,6 +1,0 @@
-<map id="zpds::hrpc::ProtoServiceBase::ServiceName" name="zpds::hrpc::ProtoServiceBase::ServiceName">
-<area shape="rect" id="node2" href="$d1/de5/classzpds_1_1hrpc_1_1HrpcMasterEndpointService.html#a860e41fb2a74ac1c0c66b953cec12c51" title="zpds::hrpc::HrpcMasterEndpoint\lService::HrpcMasterEndpointService" alt="" coords="437,28,677,67"/>
-<area shape="rect" id="node3" href="$de/d73/classzpds_1_1hrpc_1_1HrpcRemoteEndpointService.html#a6290d37dd2513a310be0a69eee91c0c1" title="zpds::hrpc::HrpcRemoteEndpoint\lService::HrpcRemoteEndpointService" alt="" coords="434,91,680,130"/>
-<area shape="rect" id="node4" href="$db/da0/classzpds_1_1hrpc_1_1ProtoServiceBase.html#a47204ce062359cc18515098f92a3e949" title="zpds::hrpc::ProtoService\lBase::ServiceOKAction" alt="" coords="220,28,386,67"/>
-<area shape="rect" id="node5" href="$db/da0/classzpds_1_1hrpc_1_1ProtoServiceBase.html#a0856d6ef35ed9c436d01f948f64f4b68" title="zpds::hrpc::ProtoService\lBase::ServiceErrAction" alt="" coords="220,91,386,130"/>
-</map>

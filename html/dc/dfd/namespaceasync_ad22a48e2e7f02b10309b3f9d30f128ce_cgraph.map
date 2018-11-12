@@ -1,9 +1,0 @@
-<map id="async::parallel_for" name="async::parallel_for">
-<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#ab2674c045a6d36f4db66d185f1f80f15" title="async::parallel_for" alt="" coords="203,68,332,93"/>
-<area shape="rect" id="node6" href="$dc/dfd/namespaceasync.html#aa1b87ad896d8a5713bdceec2f6c00356" title="async::default_scheduler" alt="" coords="183,120,352,145"/>
-<area shape="rect" id="node3" href="$d8/dfb/namespaceasync_1_1detail.html#a73bbc372c0d707391c711068c9f6bdcd" title="async::detail::internal\l_parallel_for" alt="" coords="413,5,560,44"/>
-<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#a82f65a2ddc58c47529ebeaa55a88b6ec" title="async::to_partitioner" alt="" coords="416,68,557,93"/>
-<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#ae699d1d151a606b3aec399c64755380f" title="async::local_spawn" alt="" coords="631,12,768,37"/>
-<area shape="rect" id="node7" href="$dc/dfd/namespaceasync.html#a866623ad548e6c3bcf897a9d92fd4007" title="async::default_threadpool\l_scheduler" alt="" coords="400,117,574,156"/>
-<area shape="rect" id="node8" href="$d1/da7/classasync_1_1detail_1_1singleton.html#a0a6c7a612a45b9c38faead8060b97d7a" title="async::detail::singleton\l::get_instance" alt="" coords="622,117,778,156"/>
-</map>

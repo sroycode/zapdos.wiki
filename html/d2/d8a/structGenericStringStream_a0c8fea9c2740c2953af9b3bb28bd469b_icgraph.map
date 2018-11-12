@@ -1,9 +1,0 @@
-<map id="GenericStringStream::Peek" name="GenericStringStream::Peek">
-<area shape="rect" id="node2" href="$d0/d88/classWriter.html#acda4412ef5f4cac6e89f9544e4b10f70" title="Writer::WriteString" alt="" coords="199,80,329,105"/>
-<area shape="rect" id="node3" href="$de/d4f/classPrettyWriter.html#a3941bc21d6a261ca8a86eff330db30ef" title="PrettyWriter::RawNumber" alt="" coords="377,5,550,31"/>
-<area shape="rect" id="node4" href="$de/d4f/classPrettyWriter.html#ae544ccfe35dd7e80ed694873062409f6" title="PrettyWriter::String" alt="" coords="397,55,530,80"/>
-<area shape="rect" id="node6" href="$d0/d88/classWriter.html#ad462dc606fddea0f34fc0e190c3bdaee" title="Writer::RawNumber" alt="" coords="394,104,532,129"/>
-<area shape="rect" id="node7" href="$d0/d88/classWriter.html#a8b4dc44f471403a83c9959575796ceab" title="Writer::String" alt="" coords="414,153,513,179"/>
-<area shape="rect" id="node5" href="$de/d4f/classPrettyWriter.html#a20ecbe1d31a871e4da4a3899b40ad3cd" title="PrettyWriter::Key" alt="" coords="598,55,720,80"/>
-<area shape="rect" id="node8" href="$d0/d88/classWriter.html#a19096d2ccb90761f63ab1240337bf90a" title="Writer::Key" alt="" coords="615,153,702,179"/>
-</map>

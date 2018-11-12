@@ -1,8 +1,0 @@
-<map id="I_PrintComma" name="I_PrintComma">
-<area shape="rect" id="node2" href="$d0/d21/StringHelpers_8hpp.html#a44e8d8d6b8d54e4482d7c91f6236e548" title="I_PrintComma" alt="" coords="168,5,274,31"/>
-<area shape="rect" id="node3" href="$d0/d21/StringHelpers_8hpp.html#ae2d184e0fb160a6e0abb356076c2a0f4" title="PrintWithComma" alt="" coords="160,55,282,80"/>
-<area shape="rect" id="node4" href="$da/d3f/classzpds_1_1store_1_1LookupRecordService.html#a7dacfe61fce384f153d234c0468e8273" title="zpds::store::LookupRecord\lService::GetIndexDataAction" alt="" coords="330,16,522,55"/>
-<area shape="rect" id="node6" href="$d8/d10/classzpds_1_1store_1_1PhotonService.html#a94a8cec70a155db8d21cdad8cf89c145" title="zpds::store::PhotonService\l::GetCompleteAction" alt="" coords="336,79,517,117"/>
-<area shape="rect" id="node5" href="$dc/dcd/classzpds_1_1query_1_1LookupRecordService.html#a6fd839bc61b87c8451766da7d4951510" title="zpds::query::LookupRecord\lService::LookupRecordService" alt="" coords="570,16,775,55"/>
-<area shape="rect" id="node7" href="$df/dc5/classzpds_1_1query_1_1PhotonService.html#a3a6401c41275b096f0db5597240a33f6" title="zpds::query::PhotonService\l::PhotonService" alt="" coords="580,79,765,117"/>
-</map>

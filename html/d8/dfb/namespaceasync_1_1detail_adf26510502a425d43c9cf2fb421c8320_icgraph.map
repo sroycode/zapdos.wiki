@@ -1,7 +1,0 @@
-<map id="async::detail::schedule_task" name="async::detail::schedule_task">
-<area shape="rect" id="node2" href="$d9/dba/classasync_1_1local__task.html#aeb9a8bba4dcaeddff9f1199623a8af42" title="async::local_task::\llocal_task" alt="" coords="258,5,388,44"/>
-<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#a24844054c4498773ffbcac20e1d3c5e0" title="async::spawn" alt="" coords="272,68,374,93"/>
-<area shape="rect" id="node5" href="$de/dd1/structasync_1_1detail_1_1task__base.html#a57bef024cf545ae8296f23e9de69211c" title="async::detail::task\l_base::run_continuation" alt="" coords="241,120,405,159"/>
-<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#adaa5c90cc06740d521232ffc971317a9" title="async::spawn" alt="" coords="493,64,595,89"/>
-<area shape="rect" id="node6" href="$d6/d01/structasync_1_1detail_1_1task__func.html#a2be5bc50940ee79dd0e5c7d84c85b43a" title="async::detail::task\l_func\&lt; Sched, async\l::detail::root_exec_func,\l internal_result \&gt;::schedule" alt="" coords="453,113,634,179"/>
-</map>

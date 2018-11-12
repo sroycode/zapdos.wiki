@@ -1,6 +1,0 @@
-<map id="stem::KrovetzStemmer::vowelinstem" name="stem::KrovetzStemmer::vowelinstem">
-<area shape="rect" id="node2" href="$da/d36/classstem_1_1KrovetzStemmer.html#aba5d3a86d4b5cbbb8e43e40a8443e3c2" title="stem::KrovetzStemmer\l::past_tense" alt="" coords="210,5,367,44"/>
-<area shape="rect" id="node5" href="$da/d36/classstem_1_1KrovetzStemmer.html#a56300f62b44dc2b737675a1d771ca0f0" title="stem::KrovetzStemmer\l::aspect" alt="" coords="210,68,367,107"/>
-<area shape="rect" id="node3" href="$da/d36/classstem_1_1KrovetzStemmer.html#ab76e0bd7be19cfa3093b0036e0477a82" title="stem a term using the Krovetz algorithm into the specified buffer. The stem returned may be longer th..." alt="" coords="415,37,572,76"/>
-<area shape="rect" id="node4" href="$da/d36/classstem_1_1KrovetzStemmer.html#a6fa33e8cb4a6cb39e7fc76b97fd53713" title="stem a term using the Krovetz algorithm. The stem returned may be longer than the input term..." alt="" coords="620,37,777,76"/>
-</map>

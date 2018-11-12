@@ -1,4 +1,0 @@
-<map id="internal::ISchemaStateFactory&lt; SchemaType &gt;" name="internal::ISchemaStateFactory&lt; SchemaType &gt;">
-<area shape="rect" id="node2" href="$db/def/classinternal_1_1ISchemaStateFactory.html" title="{internal::ISchemaStateFactory\l\&lt; SchemaDocumentType::SchemaType \&gt;\n||+ ~ISchemaStateFactory()\l+ CreateSchemaValidator()\l+ DestroySchemaValidator()\l+ CreateHasher()\l+ GetHashCode()\l+ DestroryHasher()\l+ MallocState()\l+ FreeState()\l}" alt="" coords="5,260,273,440"/>
-<area shape="rect" id="node3" href="$d5/da4/classGenericSchemaValidator.html" title="JSON Schema Validator. " alt="" coords="27,489,252,1003"/>
-</map>

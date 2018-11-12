@@ -1,5 +1,0 @@
-<map id="spp::malloc_chunk::set_free_with_pinuse" name="spp::malloc_chunk::set_free_with_pinuse">
-<area shape="rect" id="node2" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a33a5e631738329520eacf9f07a531620" title="spp::malloc_chunk_header\l::clear_pinuse" alt="" coords="201,5,381,44"/>
-<area shape="rect" id="node3" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a876115d5cd3269ea47ee030601bc5f5a" title="spp::malloc_chunk_header\l::set_size_and_pinuse_of\l_free_chunk" alt="" coords="201,68,381,120"/>
-<area shape="rect" id="node4" href="$d3/de5/structspp_1_1malloc__chunk__header.html#ab7c2844231326aac1b46517329a552bd" title="spp::malloc_chunk_header\l::set_foot" alt="" coords="429,75,610,113"/>
-</map>

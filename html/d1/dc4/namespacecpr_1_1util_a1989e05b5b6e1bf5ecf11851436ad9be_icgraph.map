@@ -1,8 +1,0 @@
-<map id="cpr::util::urlEncode" name="cpr::util::urlEncode">
-<area shape="rect" id="node2" href="$dd/d99/classcpr_1_1Cookies.html#aab2fdbd1a8d730a1e419805bec06abda" title="cpr::Cookies::GetEncoded" alt="" coords="201,16,378,41"/>
-<area shape="rect" id="node4" href="$d9/d40/classcpr_1_1Parameters.html#a26a4a3a76c45d0c2e6398e4a0a53577a" title="cpr::Parameters::AddParameter" alt="" coords="185,68,395,93"/>
-<area shape="rect" id="node6" href="$d6/d59/classcpr_1_1Payload.html#af1ec76b2abee9a466df80d9f8745e405" title="cpr::Payload::AddPair" alt="" coords="215,117,365,143"/>
-<area shape="rect" id="node3" href="$d2/d80/classcpr_1_1Session_1_1Impl.html#a3e413ca8ba38f2b02d68a4832fd80c27" title="cpr::Session::Impl\l::SetCookies" alt="" coords="475,5,603,44"/>
-<area shape="rect" id="node5" href="$d9/d40/classcpr_1_1Parameters.html#a1293f29b092cabfeb5fc685eb084f544" title="cpr::Parameters::Parameters" alt="" coords="443,68,635,93"/>
-<area shape="rect" id="node7" href="$d6/d59/classcpr_1_1Payload.html#a15e903f1124964688542ce58399c6b38" title="cpr::Payload::Payload" alt="" coords="463,117,614,143"/>
-</map>

@@ -1,6 +1,0 @@
-<map id="zpds::store::ProfileTable" name="zpds::store::ProfileTable">
-<area shape="rect" id="node2" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html" title="{zpds::store::StoreTable\l\&lt; ProfileT \&gt;\n|# PrimaryKey\l# unique_keys\l# index_keys\l|+ StoreTable()\l+ StoreTable()\l+ StoreTable()\l+ ~StoreTable()\l+ operator=()\l+ GetOne()\l+ GetMany()\l+ AddTrans()\l+ GetKey()\l+ GetSecondaryValue()\land 6 more...\l}" alt="" coords="17,652,178,899"/>
-<area shape="rect" id="node3" href="$d0/d85/classzpds_1_1store_1_1StoreLevel.html" title="{zpds::store::StoreLevel\n|# db\l|+ StoreLevel()\l+ StoreLevel()\l+ operator=()\l+ Initialize()\l+ getDB()\l}" alt="" coords="13,181,171,308"/>
-<area shape="rect" id="node5" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html" title="{zpds::store::StoreTable\&lt; T \&gt;\n|# PrimaryKey\l# unique_keys\l# index_keys\l|+ StoreTable()\l+ ~StoreTable()\l+ StoreTable()\l+ StoreTable()\l+ operator=()\l+ GetOne()\l+ GetMany()\l+ AddTrans()\l+ GetKey()\l+ GetSecondaryValue()\land 6 more...\l}" alt="" coords="114,357,302,591"/>
-<area shape="rect" id="node4" href="$d8/d65/classzpds_1_1store_1_1StoreBase.html" title="{zpds::store::StoreBase\n||+ EncodeKeyType()\l+ EncodePrimaryKey()\l+ DecodePrimaryKey()\l+ EncodeSecondaryKey()\l+ EncodeSecondaryKey()\l}" alt="" coords="5,5,179,132"/>
-</map>

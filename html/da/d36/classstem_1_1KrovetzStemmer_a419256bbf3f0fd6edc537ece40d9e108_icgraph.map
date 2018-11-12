@@ -1,4 +1,0 @@
-<map id="stem::KrovetzStemmer::ic_endings" name="stem::KrovetzStemmer::ic_endings">
-<area shape="rect" id="node2" href="$da/d36/classstem_1_1KrovetzStemmer.html#ab76e0bd7be19cfa3093b0036e0477a82" title="stem a term using the Krovetz algorithm into the specified buffer. The stem returned may be longer th..." alt="" coords="210,5,367,44"/>
-<area shape="rect" id="node3" href="$da/d36/classstem_1_1KrovetzStemmer.html#a6fa33e8cb4a6cb39e7fc76b97fd53713" title="stem a term using the Krovetz algorithm. The stem returned may be longer than the input term..." alt="" coords="415,5,572,44"/>
-</map>

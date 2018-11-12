@@ -1,8 +1,0 @@
-<map id="spp_::sparsehash_internal::read_data_internal" name="spp_::sparsehash_internal::read_data_internal">
-<area shape="rect" id="node2" href="$de/d7e/namespacespp___1_1sparsehash__internal.html#ae2189005ca62b9b65aaabb7771877429" title="spp_::sparsehash_internal\l::read_data" alt="" coords="231,107,409,145"/>
-<area shape="rect" id="node3" href="$de/d7e/namespacespp___1_1sparsehash__internal.html#a838c9faea24e16dcf608481c6811222f" title="spp_::sparsehash_internal\l::read_bigendian_number" alt="" coords="457,12,635,51"/>
-<area shape="rect" id="node5" href="$db/d49/structspp___1_1sparsehash__internal_1_1pod__serializer.html#a12745626431e78f81b578a8bd6e4e859" title="spp_::sparsehash_internal\l::pod_serializer::operator()" alt="" coords="457,75,635,113"/>
-<area shape="rect" id="node6" href="$d9/d6d/classspp___1_1sparsegroup.html#aec5b73df885b1b1a3279e64ac5125b95" title="spp_::sparsegroup::\lread_metadata" alt="" coords="476,137,615,176"/>
-<area shape="rect" id="node7" href="$d9/d6d/classspp___1_1sparsegroup.html#aa22c6c0cd056e3ba2c641ac1245ae1b8" title="spp_::sparsegroup::\lread_nopointer_data" alt="" coords="473,200,618,239"/>
-<area shape="rect" id="node4" href="$d7/d0d/classspp___1_1sparsetable.html#a5d0f7d967d005963f9ae38ec1a18fe06" title="spp_::sparsetable\&lt;\l value_type, allocator\l_type \&gt;::read_32_or_64" alt="" coords="683,5,846,57"/>
-</map>

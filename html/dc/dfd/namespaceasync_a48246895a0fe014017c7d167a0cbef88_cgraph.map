@@ -1,5 +1,0 @@
-<map id="async::local_spawn" name="async::local_spawn">
-<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#aa1b87ad896d8a5713bdceec2f6c00356" title="async::default_scheduler" alt="" coords="190,12,359,37"/>
-<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#a866623ad548e6c3bcf897a9d92fd4007" title="async::default_threadpool\l_scheduler" alt="" coords="407,5,581,44"/>
-<area shape="rect" id="node4" href="$d1/da7/classasync_1_1detail_1_1singleton.html#a0a6c7a612a45b9c38faead8060b97d7a" title="async::detail::singleton\l::get_instance" alt="" coords="629,5,785,44"/>
-</map>

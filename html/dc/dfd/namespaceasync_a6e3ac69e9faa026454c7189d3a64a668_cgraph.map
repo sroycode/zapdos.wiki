@@ -1,6 +1,0 @@
-<map id="async::static_partitioner" name="async::static_partitioner">
-<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#a03ace54239330c1e9902d7d74c658e2e" title="async::static_partitioner" alt="" coords="215,5,376,31"/>
-<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#a4ac8d62aa327fea5d56a262b7ef7c197" title="async::make_range" alt="" coords="227,55,364,80"/>
-<area shape="rect" id="node4" href="$d0/d2c/classasync_1_1range.html#a54434c252e17e4d052f673c4d2bcb1bf" title="async::range::begin" alt="" coords="227,104,364,129"/>
-<area shape="rect" id="node5" href="$d0/d2c/classasync_1_1range.html#a0d792ddbb7b8d88d648641cbd0aca2d3" title="async::range::end" alt="" coords="232,153,359,179"/>
-</map>

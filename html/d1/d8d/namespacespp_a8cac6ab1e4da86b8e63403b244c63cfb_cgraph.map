@@ -1,7 +1,0 @@
-<map id="spp::mspace_usable_size" name="spp::mspace_usable_size">
-<area shape="rect" id="node2" href="$d1/d8d/namespacespp.html#a0c948159f56658a6718c7d17a424311b" title="spp::mem2chunk" alt="" coords="257,5,380,31"/>
-<area shape="rect" id="node3" href="$d3/de5/structspp_1_1malloc__chunk__header.html#af46873c022dfcfae00ecd3fa68794319" title="spp::malloc_chunk_header\l::is_inuse" alt="" coords="228,55,409,93"/>
-<area shape="rect" id="node4" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a9790204d4835fd75b6fde9b23450c309" title="spp::malloc_chunk_header\l::chunksize" alt="" coords="228,117,409,156"/>
-<area shape="rect" id="node5" href="$dc/d26/structspp_1_1malloc__chunk.html#ac2402d2b3ed21c2aae94979b5544edeb" title="spp::malloc_chunk::\loverhead_for" alt="" coords="249,180,388,219"/>
-<area shape="rect" id="node6" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a63b978c487b1a193a637d325dbd87285" title="spp::malloc_chunk_header\l::is_mmapped" alt="" coords="457,180,637,219"/>
-</map>

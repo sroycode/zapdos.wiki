@@ -1,9 +1,0 @@
-<map id="internal::Schema::CheckDoubleMinimum" name="internal::Schema::CheckDoubleMinimum">
-<area shape="rect" id="node2" href="$d2/ddb/classinternal_1_1Schema.html#a8336bcea8d0e802c4b070da18e04f1dd" title="internal::Schema::Double" alt="" coords="272,5,443,31"/>
-<area shape="rect" id="node3" href="$d2/ddb/classinternal_1_1Schema.html#a6d1f3ada8d8151319b1db505352651e6" title="internal::Schema::CheckInt" alt="" coords="267,55,448,80"/>
-<area shape="rect" id="node6" href="$d2/ddb/classinternal_1_1Schema.html#a0ac91a6f4d1e3d6267fb9656d84f275a" title="internal::Schema::CheckUint" alt="" coords="262,104,452,129"/>
-<area shape="rect" id="node4" href="$d2/ddb/classinternal_1_1Schema.html#a1e3a87b01db90408be438dd4f5b8ee28" title="internal::Schema::Int" alt="" coords="512,5,656,31"/>
-<area shape="rect" id="node5" href="$d2/ddb/classinternal_1_1Schema.html#a0190028fee83533e2b93f19ff5a99902" title="internal::Schema::Int64" alt="" coords="505,55,663,80"/>
-<area shape="rect" id="node7" href="$d2/ddb/classinternal_1_1Schema.html#abd42af9c38c9a02cda760567751fb00f" title="internal::Schema::Uint" alt="" coords="508,104,660,129"/>
-<area shape="rect" id="node8" href="$d2/ddb/classinternal_1_1Schema.html#a1f80b1a9502b71530a98694e7b54987d" title="internal::Schema::Uint64" alt="" coords="500,153,668,179"/>
-</map>

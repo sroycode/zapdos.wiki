@@ -1,9 +1,0 @@
-<map id="spp_::is_relocatable&lt; T &gt;" name="spp_::is_relocatable&lt; T &gt;">
-<area shape="rect" id="node4" href="$dd/d00/structspp___1_1is__relocatable_3_01const_01T_01_4.html" title="{spp_::is_relocatable\l\&lt; const T \&gt;\n||}" alt="" coords="5,504,145,591"/>
-<area shape="rect" id="node5" href="$d2/da0/structspp___1_1is__relocatable_3_01const_01volatile_01T_01_4.html" title="{spp_::is_relocatable\l\&lt; const volatile T \&gt;\n||}" alt="" coords="169,504,309,591"/>
-<area shape="rect" id="node6" href="$da/dcc/structspp___1_1is__relocatable_3_01volatile_01T_01_4.html" title="{spp_::is_relocatable\l\&lt; volatile T \&gt;\n||}" alt="" coords="333,504,473,591"/>
-<area shape="rect" id="node7" href="$d1/d3e/structspp___1_1is__relocatable.html" title="{spp_::is_relocatable\&lt; A \&gt;\n||}" alt="" coords="497,511,667,584"/>
-<area shape="rect" id="node2" href="$d8/d6a/structspp___1_1integral__constant.html" title="{spp_::integral_constant\l\&lt; bool,(is_integral\&lt; T\l \&gt;::value\|\|is_floating\l_point\&lt; T \&gt;::value\|\|is_pointer\l\&lt; T \&gt;::value)\&gt;\n|+ value\l|}" alt="" coords="224,193,417,320"/>
-<area shape="rect" id="node3" href="$d8/d6a/structspp___1_1integral__constant.html" title="{spp_::integral_constant\l\&lt; T, v \&gt;\n|+ value\l|}" alt="" coords="241,5,400,92"/>
-<area shape="rect" id="node8" href="$d8/d39/structspp___1_1is__relocatable_3_01A[N]_4.html" title="{spp_::is_relocatable\l\&lt; A[N]\&gt;\n||}" alt="" coords="512,640,652,727"/>
-</map>

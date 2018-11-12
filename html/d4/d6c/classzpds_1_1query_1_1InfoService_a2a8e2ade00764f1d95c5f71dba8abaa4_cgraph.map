@@ -1,5 +1,0 @@
-<map id="zpds::query::InfoService::InfoService" name="zpds::query::InfoService::InfoService">
-<area shape="rect" id="node2" href="$d0/d5d/classzpds_1_1query_1_1ServiceBase.html#a767a8c0be8d6debe31668706ef90259c" title="zpds::query::ServiceBase\l::HttpOKAction" alt="" coords="218,5,390,44"/>
-<area shape="rect" id="node3" href="$d0/d5d/classzpds_1_1query_1_1ServiceBase.html#a1cb2db0c78334c769259d51913a75592" title="zpds::query::ServiceBase\l::HttpErrorAction" alt="" coords="218,68,390,107"/>
-<area shape="rect" id="node4" href="$de/ddb/namespacezpds_1_1query.html#a677a45deda49a47a1eb3586f7e62ff84" title="zpds::query::pb2json" alt="" coords="232,131,376,156"/>
-</map>

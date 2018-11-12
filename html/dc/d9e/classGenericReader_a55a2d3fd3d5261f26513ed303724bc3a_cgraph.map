@@ -1,6 +1,0 @@
-<map id="GenericReader::IterativeParse" name="GenericReader::IterativeParse">
-<area shape="rect" id="node2" href="$dc/d9e/classGenericReader.html#a9b3547ce0d99a8e53177c3d193e3d462" title="GenericReader::Tokenize" alt="" coords="230,5,401,31"/>
-<area shape="rect" id="node3" href="$dc/d9e/classGenericReader.html#ae20c2989d379782f3bbf81561a67ebcd" title="GenericReader::Predict" alt="" coords="235,55,396,80"/>
-<area shape="rect" id="node4" href="$dc/d9e/classGenericReader.html#a46660019ff1ed42bc192d9b5f9119b0f" title="GenericReader::HandleError" alt="" coords="220,104,411,129"/>
-<area shape="rect" id="node5" href="$dc/d9e/classGenericReader.html#ac417441794477ea747b63adb6d3653a9" title="Whether a parse error has occured in the last parsing. " alt="" coords="459,104,666,129"/>
-</map>

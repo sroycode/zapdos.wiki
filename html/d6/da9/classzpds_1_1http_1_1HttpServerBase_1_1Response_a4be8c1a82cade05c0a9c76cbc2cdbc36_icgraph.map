@@ -1,5 +1,0 @@
-<map id="zpds::http::HttpServerBase::Response::size" name="zpds::http::HttpServerBase::Response::size">
-<area shape="rect" id="node2" href="$d6/da9/classzpds_1_1http_1_1HttpServerBase_1_1Response.html#a7709c3ec3c1fdbdefd0686cdb15dbb3f" title="zpds::http::HttpServerBase\l::Response::write_header" alt="" coords="234,5,415,44"/>
-<area shape="rect" id="node4" href="$d6/da9/classzpds_1_1http_1_1HttpServerBase_1_1Response.html#aeedb46c3a2ce96d489d13193c88fbddb" title="Convenience function for writing status line, header fields, and content. " alt="" coords="234,68,415,107"/>
-<area shape="rect" id="node3" href="$d6/da9/classzpds_1_1http_1_1HttpServerBase_1_1Response.html#af64d183fde7b59dd76563a8077503f74" title="Convenience function for writing status line, potential header fields, and empty content. " alt="" coords="463,5,643,44"/>
-</map>

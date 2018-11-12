@@ -1,6 +1,0 @@
-<map id="async::detail::func_holder&lt; Func, typename &gt;" name="async::detail::func_holder&lt; Func, typename &gt;">
-<area shape="rect" id="node2" href="$da/deb/structasync_1_1detail_1_1func__holder.html" title="{async::detail::func\l_holder\&lt; Func \&gt;\n|+ func\l|+ get_func()\l+ init_func()\l+ destroy_func()\l}" alt="" coords="19,193,147,307"/>
-<area shape="rect" id="node5" href="$da/deb/structasync_1_1detail_1_1func__holder.html" title="{async::detail::func\l_holder\&lt; async::detail\l::root_exec_func \&gt;\n|+ func\l|+ get_func()\l+ init_func()\l+ destroy_func()\l}" alt="" coords="124,331,276,457"/>
-<area shape="rect" id="node3" href="$d6/d01/structasync_1_1detail_1_1task__func.html" title="{async::detail::task\l_func\&lt; Sched, Func,\l Result \&gt;\n|+ vtable_impl\l|+ task_func()\l+ ~task_func()\l+ run()\l+ cancel()\l+ schedule()\l+ destroy()\l}" alt="" coords="5,481,149,648"/>
-<area shape="rect" id="node4" href="$d6/d01/structasync_1_1detail_1_1task__func.html" title="{async::detail::task\l_func\&lt; Sched, async\l::detail::root_exec_func,\l internal_result \&gt;\n|+ vtable_impl\l|+ task_func()\l+ ~task_func()\l+ run()\l+ cancel()\l+ schedule()\l+ destroy()\l}" alt="" coords="49,736,212,916"/>
-</map>

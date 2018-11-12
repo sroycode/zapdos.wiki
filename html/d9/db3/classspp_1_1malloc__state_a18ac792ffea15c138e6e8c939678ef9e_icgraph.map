@@ -1,5 +1,0 @@
-<map id="spp::malloc_state::mmap_resize" name="spp::malloc_state::mmap_resize">
-<area shape="rect" id="node2" href="$d9/db3/classspp_1_1malloc__state.html#a5a067b16f5d28b425138921634b389d4" title="spp::malloc_state::\ltry_realloc_chunk" alt="" coords="186,5,318,44"/>
-<area shape="rect" id="node3" href="$d1/d8d/namespacespp.html#a052e99d014bfd106bd7dfaa9f080909b" title="spp::mspace_realloc" alt="" coords="366,12,510,37"/>
-<area shape="rect" id="node4" href="$dd/d43/classspp_1_1spp__allocator.html#aadc82769b68b3261f1f11c6d88f402a6" title="spp::spp_allocator\l::reallocate" alt="" coords="558,5,687,44"/>
-</map>

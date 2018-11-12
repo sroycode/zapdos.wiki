@@ -1,9 +1,0 @@
-<map id="zpds::store::StoreLevel::getDB" name="zpds::store::StoreLevel::getDB">
-<area shape="rect" id="node2" href="$db/d8b/classzpds_1_1store_1_1TablePrint.html#a1ff318bfaad7ff832c42dcad27bf3450" title="zpds::store::TablePrint\l::PrintAll" alt="" coords="242,5,396,44"/>
-<area shape="rect" id="node3" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#ac4ee5e49e66ef0da4e8ffb2081e5013c" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::GetOne" alt="" coords="240,68,398,107"/>
-<area shape="rect" id="node4" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#a4bfc8c16eeaca5d04b55828bec312a5f" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::GetMany" alt="" coords="240,131,398,169"/>
-<area shape="rect" id="node5" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#acf0afee570021cc987e68d5c8d580305" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::GetSecondaryValue" alt="" coords="211,193,427,232"/>
-<area shape="rect" id="node6" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#aaa4c741cd7d7f80f31467fbaa4fd6d3f" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::GetKeysFromIndex" alt="" coords="213,256,425,295"/>
-<area shape="rect" id="node7" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#a1fcde581e43ff2cf54efcc78694d4d54" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::ScanTable" alt="" coords="239,319,399,357"/>
-<area shape="rect" id="node8" href="$d8/d24/classzpds_1_1store_1_1StoreTable.html#a6829c8791e9e58e0c22b5ab40c287f95" title="zpds::store::StoreTable\l\&lt; ProfileT \&gt;::ScanIndex" alt="" coords="239,381,399,420"/>
-</map>

@@ -1,6 +1,0 @@
-<map id="async::detail::task_base::add_continuation" name="async::detail::task_base::add_continuation">
-<area shape="rect" id="node2" href="$d8/dfb/namespaceasync_1_1detail.html#ad3e2e62536fcb369fb6f6a1ab615fe2d" title="async::detail::is_finished" alt="" coords="224,5,390,31"/>
-<area shape="rect" id="node3" href="$d6/d2b/classasync_1_1detail_1_1continuation__vector.html#ac9fd053e9a169fca75dab97609b8baa2" title="async::detail::continuation\l_vector::try_add" alt="" coords="220,55,395,93"/>
-<area shape="rect" id="node4" href="$de/de3/classasync_1_1detail_1_1compressed__ptr.html#ac083198ac7495c04cfdcec6d392c5115" title="async::detail::compressed\l_ptr::get_flags" alt="" coords="443,23,618,61"/>
-<area shape="rect" id="node5" href="$de/de3/classasync_1_1detail_1_1compressed__ptr.html#ae49eb635cbc31b9b3657a3a7bb993fe9" title="async::detail::compressed\l_ptr::get_ptr" alt="" coords="443,85,618,124"/>
-</map>

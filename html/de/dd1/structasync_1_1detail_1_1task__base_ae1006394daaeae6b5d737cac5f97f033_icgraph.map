@@ -1,5 +1,0 @@
-<map id="async::detail::task_base::wait" name="async::detail::task_base::wait">
-<area shape="rect" id="node2" href="$d8/dfb/classasync_1_1detail_1_1basic__task.html#ae0ade2a816fc0569a4a52762b95c49e5" title="async::detail::basic\l_task::wait" alt="" coords="192,5,326,44"/>
-<area shape="rect" id="node3" href="$d8/dfb/classasync_1_1detail_1_1basic__task.html#a885a5c6a69788b25a6584e9c9309e70c" title="async::detail::basic\l_task::get_exception" alt="" coords="187,68,331,107"/>
-<area shape="rect" id="node4" href="$de/db7/structasync_1_1detail_1_1task__result.html#a513806bb743c8c38252614a5045bde30" title="async::detail::task\l_result\&lt; internal_result\l \&gt;::wait_and_throw" alt="" coords="181,131,337,183"/>
-</map>

@@ -1,7 +1,0 @@
-<map id="spp::malloc_state::init_top" name="spp::malloc_state::init_top">
-<area shape="rect" id="node2" href="$d0/d9b/spp__dlalloc_8h.html#a5b6b34de456c2d431ff7aabb7df27e0c" title="align_offset" alt="" coords="432,5,521,31"/>
-<area shape="rect" id="node3" href="$d1/d8d/namespacespp.html#a86b50bffa696a42c61e0e82b71fbb3ed" title="spp::chunk2mem" alt="" coords="415,104,538,129"/>
-<area shape="rect" id="node4" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a98823660a56ed72d24b32ac957e1de4f" title="spp::malloc_chunk_header\l::chunk_plus_offset" alt="" coords="186,156,367,195"/>
-<area shape="rect" id="node5" href="$d1/d8d/namespacespp.html#a193b0865c3a0d51b5078a8a2f493f1f3" title="spp::top_foot_size" alt="" coords="211,55,341,80"/>
-<area shape="rect" id="node6" href="$d1/d8d/namespacespp.html#aa2708449d434bdc78a486f78b8c1303f" title="spp::pad_request" alt="" coords="415,55,539,80"/>
-</map>

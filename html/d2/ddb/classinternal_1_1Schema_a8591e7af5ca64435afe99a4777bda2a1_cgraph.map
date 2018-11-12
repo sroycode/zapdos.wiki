@@ -1,6 +1,0 @@
-<map id="internal::Schema::CreateParallelValidator" name="internal::Schema::CreateParallelValidator">
-<area shape="rect" id="node2" href="$db/def/classinternal_1_1ISchemaStateFactory.html#a4ac37b9d3e9526004c82692473f978f4" title="internal::ISchemaStateFactory\l::CreateHasher" alt="" coords="222,5,423,44"/>
-<area shape="rect" id="node3" href="$db/def/classinternal_1_1ISchemaStateFactory.html#ada92ebf8e9ef994f7e20a0f7f9750519" title="internal::ISchemaStateFactory\l::MallocState" alt="" coords="222,68,423,107"/>
-<area shape="rect" id="node4" href="$d2/ddb/classinternal_1_1Schema.html#a0468a42e3f347761b9cc1f9a6fab121d" title="internal::Schema::Create\lSchemaValidators" alt="" coords="238,131,407,169"/>
-<area shape="rect" id="node5" href="$db/def/classinternal_1_1ISchemaStateFactory.html#ae8c98fcff6a057b4fcd9018fc14551a8" title="internal::ISchemaStateFactory\l::CreateSchemaValidator" alt="" coords="471,160,671,199"/>
-</map>

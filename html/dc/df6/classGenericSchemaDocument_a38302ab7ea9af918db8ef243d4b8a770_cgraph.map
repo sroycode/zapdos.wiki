@@ -1,6 +1,0 @@
-<map id="GenericSchemaDocument::CreateSchemaRecursive" name="GenericSchemaDocument::CreateSchemaRecursive">
-<area shape="rect" id="node2" href="$dc/df6/classGenericSchemaDocument.html#a683d864da98a955e02aea2bf3035f463" title="GenericSchemaDocument\l::GetSchema" alt="" coords="231,5,409,44"/>
-<area shape="rect" id="node3" href="$dc/df6/classGenericSchemaDocument.html#ab0fd902c941c703444f93a4111d2b53f" title="GenericSchemaDocument\l::CreateSchema" alt="" coords="231,68,409,107"/>
-<area shape="rect" id="node4" href="$dc/df6/classGenericSchemaDocument.html#a2c2fcd99bfff9a5c5dec0f79b1cd68ed" title="GenericSchemaDocument\l::HandleRefSchema" alt="" coords="457,68,634,107"/>
-<area shape="rect" id="node5" href="$de/d8b/classIGenericRemoteSchemaDocumentProvider.html#aad112a069dd57fe850fafd04cbb4777b" title="IGenericRemoteSchemaDocument\lProvider::GetRemoteDocument" alt="" coords="682,68,911,107"/>
-</map>

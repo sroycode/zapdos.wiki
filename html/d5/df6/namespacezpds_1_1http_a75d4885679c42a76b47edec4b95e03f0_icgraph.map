@@ -1,4 +1,0 @@
-<map id="zpds::http::spin_loop_pause" name="zpds::http::spin_loop_pause">
-<area shape="rect" id="node2" href="$d6/d4a/classzpds_1_1http_1_1ScopeRunner.html#a0cbf687021d47bb7e4c9590aceb374dc" title="Returns nullptr if scope should be exited, or a shared lock otherwise. " alt="" coords="197,5,365,44"/>
-<area shape="rect" id="node3" href="$d6/d4a/classzpds_1_1http_1_1ScopeRunner.html#abd057de462a474970c41205c630562c5" title="Blocks until all shared locks are released, then prevents future shared locks. " alt="" coords="197,68,365,107"/>
-</map>

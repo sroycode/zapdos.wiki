@@ -1,6 +1,0 @@
-<map id="async::detail::internal_parallel_map_reduce" name="async::detail::internal_parallel_map_reduce">
-<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#acc5584d9fafcca0b48386d07a5902d6e" title="async::parallel_map\l_reduce" alt="" coords="207,33,347,72"/>
-<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#aaa74225485ae63dfa8c82bb3a066a439" title="async::parallel_map\l_reduce" alt="" coords="402,5,542,44"/>
-<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#ac0fcdd16d6c4dda47b54e5b918377a5b" title="async::parallel_reduce" alt="" coords="395,68,549,93"/>
-<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#a6b4f087440c448e88765ee18531ea9f9" title="async::parallel_reduce" alt="" coords="597,68,752,93"/>
-</map>

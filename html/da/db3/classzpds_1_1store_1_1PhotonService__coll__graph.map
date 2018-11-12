@@ -1,4 +1,0 @@
-<map id="zpds::store::PhotonService" name="zpds::store::PhotonService">
-<area shape="rect" id="node2" href="$d7/d9e/classzpds_1_1store_1_1ProfileService.html" title="{zpds::store::ProfileService\n||+ GetProfileAction()\l+ SetProfileAction()\l+ NewProfileAction()\l+ VerifyProfile()\l+ GetSimpleTemplateAction()\l+ GetAllSimpleTemplateAction()\l+ SetSimpleTemplateAction()\l# GetProfile()\l# GetSimpleTemplate()\l}" alt="" coords="5,180,215,360"/>
-<area shape="rect" id="node3" href="$d8/d65/classzpds_1_1store_1_1StoreBase.html" title="{zpds::store::StoreBase\n||+ EncodeKeyType()\l+ EncodePrimaryKey()\l+ DecodePrimaryKey()\l+ EncodeSecondaryKey()\l+ EncodeSecondaryKey()\l}" alt="" coords="23,5,197,132"/>
-</map>

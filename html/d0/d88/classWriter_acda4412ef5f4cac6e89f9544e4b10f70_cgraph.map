@@ -1,8 +1,0 @@
-<map id="Writer::WriteString" name="Writer::WriteString">
-<area shape="rect" id="node2" href="$d8/d95/stream_8h.html#aa817b00a466bb84d96c5de1616436c95" title="Reserve n characters for writing to a stream. " alt="" coords="234,5,325,31"/>
-<area shape="rect" id="node3" href="$de/d06/encodings_8h.html#ad57ba7f2912c5509924b69dec7db4396" title="Write character to a stream, presuming buffer is reserved. " alt="" coords="238,55,321,80"/>
-<area shape="rect" id="node4" href="$d0/d88/classWriter.html#a94140803bba7863a1b39c936bbe6d262" title="Writer::ScanWriteUnescaped\lString" alt="" coords="183,104,376,143"/>
-<area shape="rect" id="node6" href="$d2/d8a/structGenericStringStream.html#a0c8fea9c2740c2953af9b3bb28bd469b" title="GenericStringStream\l::Peek" alt="" coords="207,167,352,205"/>
-<area shape="rect" id="node7" href="$d2/d8a/structGenericStringStream.html#a0d26e3e77e4fca64a87c2d71f48ac5e5" title="GenericStringStream\l::Take" alt="" coords="207,229,352,268"/>
-<area shape="rect" id="node5" href="$d2/d8a/structGenericStringStream.html#abc73d04baf4c7c58f383bc52536e8ac4" title="GenericStringStream\l::Tell" alt="" coords="424,104,570,143"/>
-</map>

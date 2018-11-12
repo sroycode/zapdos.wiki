@@ -1,7 +1,0 @@
-<map id="Writer::Bool" name="Writer::Bool">
-<area shape="rect" id="node2" href="$d0/d88/classWriter.html#a1fc40f8b9f3abc2548c0c5782ce1755d" title="Writer::Prefix" alt="" coords="156,5,254,31"/>
-<area shape="rect" id="node3" href="$d0/d88/classWriter.html#adc1cadbabc309d31f19cf7463251d879" title="Writer::EndValue" alt="" coords="144,55,265,80"/>
-<area shape="rect" id="node4" href="$d0/d88/classWriter.html#a42ad68b6950431bb8ca0199568546eaf" title="Writer::WriteBool" alt="" coords="144,104,266,129"/>
-<area shape="rect" id="node5" href="$d8/d95/stream_8h.html#aa817b00a466bb84d96c5de1616436c95" title="Reserve n characters for writing to a stream. " alt="" coords="314,79,405,104"/>
-<area shape="rect" id="node6" href="$de/d06/encodings_8h.html#ad57ba7f2912c5509924b69dec7db4396" title="Write character to a stream, presuming buffer is reserved. " alt="" coords="317,128,401,153"/>
-</map>

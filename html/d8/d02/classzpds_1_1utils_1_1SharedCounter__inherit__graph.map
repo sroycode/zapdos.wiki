@@ -1,4 +1,0 @@
-<map id="zpds::utils::SharedCounter" name="zpds::utils::SharedCounter">
-<area shape="rect" id="node2" href="$de/d53/classzpds_1_1utils_1_1SharedObject.html" title="{zpds::utils::SharedObject\l\&lt; uint64_t \&gt;\n|+ t_\l+ mutex_\l|+ SharedObject()\l+ SharedObject()\l+ SharedObject()\l+ operator=()\l+ ~SharedObject()\l+ Set()\l+ Get()\l}" alt="" coords="21,233,190,413"/>
-<area shape="rect" id="node3" href="$de/d53/classzpds_1_1utils_1_1SharedObject.html" title="{zpds::utils::SharedObject\&lt; T \&gt;\n|+ t_\l+ mutex_\l|+ SharedObject()\l+ operator=()\l+ SharedObject()\l+ SharedObject()\l+ ~SharedObject()\l+ Set()\l+ Get()\l}" alt="" coords="5,5,206,172"/>
-</map>

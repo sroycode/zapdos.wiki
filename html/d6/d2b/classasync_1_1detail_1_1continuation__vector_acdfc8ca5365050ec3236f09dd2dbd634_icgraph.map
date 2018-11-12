@@ -1,4 +1,0 @@
-<map id="async::detail::continuation_vector::flush_and_lock" name="async::detail::continuation_vector::flush_and_lock">
-<area shape="rect" id="node2" href="$de/dd1/structasync_1_1detail_1_1task__base.html#a5d73d50a830bcb82a9c34308cb827932" title="async::detail::task\l_base::run_continuations" alt="" coords="228,12,398,51"/>
-<area shape="rect" id="node3" href="$de/db7/structasync_1_1detail_1_1task__result.html#a2f609c72b966bc8f1d86f8b631998071" title="async::detail::task\l_result\&lt; internal_result\l \&gt;::cancel_base" alt="" coords="446,5,603,57"/>
-</map>

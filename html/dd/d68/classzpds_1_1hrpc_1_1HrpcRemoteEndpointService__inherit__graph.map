@@ -1,4 +1,0 @@
-<map id="zpds::hrpc::HrpcRemoteEndpointService&lt; HttpServerT &gt;" name="zpds::hrpc::HrpcRemoteEndpointService&lt; HttpServerT &gt;">
-<area shape="rect" id="node2" href="$d0/d5d/classzpds_1_1query_1_1ServiceBase.html" title="{zpds::query::ServiceBase\l\&lt; HttpServerT \&gt;\n|# myscope\l|# ServiceBase()\l# HttpErrorAction()\l# HttpErrorAction()\l# HttpOKAction()\l# JsonRequest()\l}" alt="" coords="5,12,178,152"/>
-<area shape="rect" id="node3" href="$db/da0/classzpds_1_1hrpc_1_1ProtoServiceBase.html" title="{zpds::hrpc::ProtoService\lBase\&lt; HttpServerT \&gt;\n||# ProtoRequest()\l# SharedSecretOK()\l# ServiceName()\l# ServiceOKAction()\l# ServiceOKAction()\l# ServiceErrAction()\l}" alt="" coords="202,5,368,159"/>
-</map>

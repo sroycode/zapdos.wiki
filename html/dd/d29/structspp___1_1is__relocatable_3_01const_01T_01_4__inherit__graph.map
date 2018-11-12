@@ -1,5 +1,0 @@
-<map id="spp_::is_relocatable&lt; const T &gt;" name="spp_::is_relocatable&lt; const T &gt;">
-<area shape="rect" id="node2" href="$d1/d3e/structspp___1_1is__relocatable.html" title="{spp_::is_relocatable\&lt; T \&gt;\n||}" alt="" coords="16,369,187,443"/>
-<area shape="rect" id="node3" href="$d8/d6a/structspp___1_1integral__constant.html" title="{spp_::integral_constant\l\&lt; bool,(is_integral\&lt; T\l \&gt;::value\|\|is_floating\l_point\&lt; T \&gt;::value\|\|is_pointer\l\&lt; T \&gt;::value)\&gt;\n|+ value\l|}" alt="" coords="5,193,198,320"/>
-<area shape="rect" id="node4" href="$d8/d6a/structspp___1_1integral__constant.html" title="{spp_::integral_constant\l\&lt; T, v \&gt;\n|+ value\l|}" alt="" coords="22,5,181,92"/>
-</map>

@@ -1,5 +1,0 @@
-<map id="async::parallel_for" name="async::parallel_for">
-<area shape="rect" id="node2" href="$d8/dfb/namespaceasync_1_1detail.html#a73bbc372c0d707391c711068c9f6bdcd" title="async::detail::internal\l_parallel_for" alt="" coords="183,5,329,44"/>
-<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#a82f65a2ddc58c47529ebeaa55a88b6ec" title="async::to_partitioner" alt="" coords="185,68,327,93"/>
-<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#ae699d1d151a606b3aec399c64755380f" title="async::local_spawn" alt="" coords="377,12,514,37"/>
-</map>

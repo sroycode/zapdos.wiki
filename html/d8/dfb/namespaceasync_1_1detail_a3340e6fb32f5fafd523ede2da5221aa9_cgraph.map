@@ -1,6 +1,0 @@
-<map id="async::detail::when_any_variadic" name="async::detail::when_any_variadic">
-<area shape="rect" id="node2" href="$d8/dfb/namespaceasync_1_1detail.html#a0e6be782cbdbc4a401125aadf63d8bfb" title="async::detail::get\l_internal_task" alt="" coords="230,5,351,44"/>
-<area shape="rect" id="node3" href="$d8/dfb/namespaceasync_1_1detail.html#ab1dcc802c307d0eec2e53033009b3afd" title="async::detail::set\l_internal_task" alt="" coords="230,68,351,107"/>
-<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#a06514e97b805e4d00687e3679347fcc6" title="async::inline_scheduler" alt="" coords="210,131,370,156"/>
-<area shape="rect" id="node5" href="$df/d93/structasync_1_1detail_1_1ref__count__base.html#af8d6df9c67a03ce65555e7d8a7f8fd69" title="async::detail::ref\l_count_base\&lt; when_any\l_state\&lt; Result \&gt; \&gt;::remove_ref" alt="" coords="188,180,393,232"/>
-</map>

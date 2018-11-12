@@ -1,8 +1,0 @@
-<map id="internal::Schema::Schema" name="internal::Schema::Schema">
-<area shape="rect" id="node2" href="$d2/ddb/classinternal_1_1Schema.html#aedf4000944036d010bf6eedcbcf7c8ae" title="internal::Schema::GetMember" alt="" coords="484,40,683,65"/>
-<area shape="rect" id="node3" href="$d2/ddb/classinternal_1_1Schema.html#a472b5cecb9cddc7b4ef0dcdedeb005ba" title="internal::Schema::AddType" alt="" coords="243,37,424,62"/>
-<area shape="rect" id="node4" href="$d2/ddb/classinternal_1_1Schema.html#a46ccbd17094962256ae9ea12c31f4f92" title="internal::Schema::Assign\lIfExist" alt="" coords="249,86,418,125"/>
-<area shape="rect" id="node5" href="$d2/ddb/classinternal_1_1Schema.html#a948f4dbe9b9b70ba6b6e33abeb4b1e4f" title="internal::Schema::AddUnique\lElement" alt="" coords="236,149,431,188"/>
-<area shape="rect" id="node6" href="$d2/ddb/classinternal_1_1Schema.html#a25af17593efefc57468dad9daee0c26a" title="internal::Schema::FindProperty\lIndex" alt="" coords="231,212,436,250"/>
-<area shape="rect" id="node7" href="$d2/ddb/classinternal_1_1Schema.html#a8bd6cfe6153e0e1b44f495b07ac4c245" title="internal::Schema::Create\lPattern" alt="" coords="249,274,418,313"/>
-</map>

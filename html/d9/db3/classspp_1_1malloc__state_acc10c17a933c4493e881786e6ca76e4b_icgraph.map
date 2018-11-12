@@ -1,7 +1,0 @@
-<map id="spp::malloc_state::set_inuse" name="spp::malloc_state::set_inuse">
-<area shape="rect" id="node2" href="$d9/db3/classspp_1_1malloc__state.html#a5a067b16f5d28b425138921634b389d4" title="spp::malloc_state::\ltry_realloc_chunk" alt="" coords="186,5,318,44"/>
-<area shape="rect" id="node5" href="$d9/db3/classspp_1_1malloc__state.html#a2bc26a09f2678723c01ea4be6f93c2f6" title="spp::malloc_state::\linternal_memalign" alt="" coords="186,68,318,107"/>
-<area shape="rect" id="node6" href="$d9/db3/classspp_1_1malloc__state.html#ac24182cd5c6c13ca387edbc8a1e4c179" title="spp::malloc_state::\linternal_bulk_free" alt="" coords="186,131,318,169"/>
-<area shape="rect" id="node3" href="$d1/d8d/namespacespp.html#a052e99d014bfd106bd7dfaa9f080909b" title="spp::mspace_realloc" alt="" coords="366,12,510,37"/>
-<area shape="rect" id="node4" href="$dd/d43/classspp_1_1spp__allocator.html#aadc82769b68b3261f1f11c6d88f402a6" title="spp::spp_allocator\l::reallocate" alt="" coords="558,5,687,44"/>
-</map>

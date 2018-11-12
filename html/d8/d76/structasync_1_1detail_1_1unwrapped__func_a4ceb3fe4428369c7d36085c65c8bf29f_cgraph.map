@@ -1,7 +1,0 @@
-<map id="async::detail::unwrapped_func::operator()" name="async::detail::unwrapped_func::operator()">
-<area shape="rect" id="node2" href="$d6/db6/classasync_1_1detail_1_1ref__count__ptr.html#a0c851f69da68b2de3c01efb8c38ee266" title="async::detail::ref\l_count_ptr::get" alt="" coords="235,5,353,44"/>
-<area shape="rect" id="node3" href="$d8/dfb/namespaceasync_1_1detail.html#a0e6be782cbdbc4a401125aadf63d8bfb" title="async::detail::get\l_internal_task" alt="" coords="233,68,355,107"/>
-<area shape="rect" id="node4" href="$dc/d79/structasync_1_1detail_1_1task__result__holder.html#a63bb0526bd595bf42e328d651020a5b5" title="async::detail::task\l_result_holder::set\l_result" alt="" coords="228,131,359,183"/>
-<area shape="rect" id="node5" href="$de/dd1/structasync_1_1detail_1_1task__base.html#ab9aaa61259700720a81b0cc2a991e5a7" title="async::detail::task\l_base::finish" alt="" coords="230,207,358,245"/>
-<area shape="rect" id="node6" href="$de/db7/structasync_1_1detail_1_1task__result.html#a2f609c72b966bc8f1d86f8b631998071" title="async::detail::task\l_result::cancel_base" alt="" coords="222,269,366,308"/>
-</map>

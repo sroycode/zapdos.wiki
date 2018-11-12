@@ -1,5 +1,0 @@
-<map id="async::spawn" name="async::spawn">
-<area shape="rect" id="node2" href="$d8/dfb/namespaceasync_1_1detail.html#ab1dcc802c307d0eec2e53033009b3afd" title="async::detail::set\l_internal_task" alt="" coords="189,5,310,44"/>
-<area shape="rect" id="node3" href="$d8/dfb/namespaceasync_1_1detail.html#a0e6be782cbdbc4a401125aadf63d8bfb" title="async::detail::get\l_internal_task" alt="" coords="189,68,310,107"/>
-<area shape="rect" id="node4" href="$d8/dfb/namespaceasync_1_1detail.html#adf26510502a425d43c9cf2fb421c8320" title="async::detail::schedule_task" alt="" coords="155,131,344,156"/>
-</map>

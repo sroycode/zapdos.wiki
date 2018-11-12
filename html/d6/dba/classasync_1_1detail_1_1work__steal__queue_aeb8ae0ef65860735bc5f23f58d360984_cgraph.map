@@ -1,5 +1,0 @@
-<map id="async::detail::work_steal_queue::push" name="async::detail::work_steal_queue::push">
-<area shape="rect" id="node2" href="$d6/dba/classasync_1_1detail_1_1work__steal__queue.html#a9e2a83de4e921e76a80ab3619bbcc449" title="async::detail::work\l_steal_queue::to_signed" alt="" coords="191,5,358,44"/>
-<area shape="rect" id="node3" href="$d0/d5b/classasync_1_1task__run__handle.html#ae8ae4aee511fec3323153cdb5b4213b0" title="async::task_run_handle\l::to_void_ptr" alt="" coords="193,68,355,107"/>
-<area shape="rect" id="node4" href="$d6/db6/classasync_1_1detail_1_1ref__count__ptr.html#a191c9b8e9559881c6da90ad7f7ed851a" title="async::detail::ref\l_count_ptr::release" alt="" coords="406,68,541,107"/>
-</map>

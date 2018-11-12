@@ -1,6 +1,0 @@
-<map id="spp_::is_pointer&lt; T &gt;" name="spp_::is_pointer&lt; T &gt;">
-<area shape="rect" id="node3" href="$d0/d59/structspp___1_1is__pointer_3_01const_01T_01_4.html" title="{spp_::is_pointer\&lt; const T \&gt;\n||}" alt="" coords="5,255,187,328"/>
-<area shape="rect" id="node4" href="$d6/d7f/structspp___1_1is__pointer_3_01const_01volatile_01T_01_4.html" title="{spp_::is_pointer\&lt; const\l volatile T \&gt;\n||}" alt="" coords="211,248,370,335"/>
-<area shape="rect" id="node5" href="$d7/d09/structspp___1_1is__pointer_3_01volatile_01T_01_4.html" title="{spp_::is_pointer\&lt; volatile T \&gt;\n||}" alt="" coords="394,255,585,328"/>
-<area shape="rect" id="node2" href="$d8/d6a/structspp___1_1integral__constant.html" title="{false_type\n|+ value\l|}" alt="" coords="250,5,332,79"/>
-</map>

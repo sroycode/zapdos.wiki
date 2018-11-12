@@ -1,4 +1,0 @@
-<map id="cpr::Response" name="cpr::Response">
-<area shape="rect" id="node2" href="$dd/d99/classcpr_1_1Cookies.html" title="{cpr::Cookies\n|&#45; map_\l|+ Cookies()\l+ Cookies()\l+ Cookies()\l+ operator[]()\l+ GetEncoded()\l}" alt="" coords="5,5,121,132"/>
-<area shape="rect" id="node3" href="$d0/d93/classcpr_1_1Error.html" title="{cpr::Error\n|+ code\l+ message\l|+ Error()\l+ Error()\l+ operator bool()\l&#45; getErrorCodeForCurlError()\l}" alt="" coords="146,5,338,132"/>
-</map>

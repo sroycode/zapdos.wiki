@@ -1,5 +1,0 @@
-<map id="spp_::sparsetable::clear" name="spp_::sparsetable::clear">
-<area shape="rect" id="node2" href="$d7/d0d/classspp___1_1sparsetable.html#a80a51addfabee86c0dd1bcb1c1501bac" title="spp_::sparsetable\&lt;\l value_type, allocator\l_type \&gt;::read_metadata" alt="" coords="198,5,360,57"/>
-<area shape="rect" id="node3" href="$d7/d0d/classspp___1_1sparsetable.html#a12bb46b90f91f267a95f835a9a156ef1" title="spp_::sparsetable\&lt;\l value_type, allocator\l_type \&gt;::unserialize" alt="" coords="205,81,353,133"/>
-<area shape="rect" id="node4" href="$d2/df4/classspp___1_1sparse__hashtable.html#aa93e3715a270375da8574b73a96307fe" title="spp_::sparse_hashtable\l\&lt; Value, Value, HashFcn,\l Identity, SetKey, EqualKey,\l Alloc \&gt;::clear" alt="" coords="187,157,371,223"/>
-</map>

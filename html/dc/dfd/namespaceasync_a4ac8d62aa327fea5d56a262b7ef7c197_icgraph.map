@@ -1,8 +1,0 @@
-<map id="async::make_range" name="async::make_range">
-<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#a3ef10b709f0c69461913b9540622c3ea" title="async::parallel_for" alt="" coords="207,5,336,31"/>
-<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#a5ead0f31ce1039041a4df2973e2fbc15" title="async::parallel_map\l_reduce" alt="" coords="202,55,342,93"/>
-<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#a13e627b5a9f0cb5f1f895e924d3f1831" title="async::parallel_reduce" alt="" coords="194,117,349,143"/>
-<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#a9342f871555f5917ef28217320661aa2" title="async::static_partitioner" alt="" coords="191,167,352,192"/>
-<area shape="rect" id="node6" href="$dc/dfd/namespaceasync.html#a25a93f50301bdedadeedf4b9f4797338" title="async::auto_partitioner" alt="" coords="194,216,350,241"/>
-<area shape="rect" id="node7" href="$dc/dfd/namespaceasync.html#a228b0aa2de1d6403c45cd9362dfe9104" title="async::to_partitioner" alt="" coords="201,265,342,291"/>
-</map>

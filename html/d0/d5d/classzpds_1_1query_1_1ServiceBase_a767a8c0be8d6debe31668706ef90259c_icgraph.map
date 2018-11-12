@@ -1,7 +1,0 @@
-<map id="zpds::query::ServiceBase::HttpOKAction" name="zpds::query::ServiceBase::HttpOKAction">
-<area shape="rect" id="node2" href="$d9/da3/classzpds_1_1query_1_1CompletionService.html#a9da2c3eb1a460d2e5a22a2422744a58c" title="zpds::query::CompletionService\l::CompletionService" alt="" coords="226,5,435,44"/>
-<area shape="rect" id="node3" href="$d4/d6c/classzpds_1_1query_1_1InfoService.html#a2a8e2ade00764f1d95c5f71dba8abaa4" title="zpds::query::InfoService\l::InfoService" alt="" coords="248,68,413,107"/>
-<area shape="rect" id="node4" href="$dc/dcd/classzpds_1_1query_1_1LookupRecordService.html#a6fd839bc61b87c8451766da7d4951510" title="zpds::query::LookupRecord\lService::LookupRecordService" alt="" coords="228,131,433,169"/>
-<area shape="rect" id="node5" href="$df/dc5/classzpds_1_1query_1_1PhotonService.html#a3a6401c41275b096f0db5597240a33f6" title="zpds::query::PhotonService\l::PhotonService" alt="" coords="238,193,423,232"/>
-<area shape="rect" id="node6" href="$d0/d74/classzpds_1_1query_1_1ProfileService.html#aa135c4e686324eae6aa3421de30aa09d" title="zpds::query::ProfileService\l::ProfileService" alt="" coords="241,256,421,295"/>
-</map>

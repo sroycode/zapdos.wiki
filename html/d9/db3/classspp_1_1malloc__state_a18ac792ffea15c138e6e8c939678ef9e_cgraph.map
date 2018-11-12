@@ -1,7 +1,0 @@
-<map id="spp::malloc_state::mmap_resize" name="spp::malloc_state::mmap_resize">
-<area shape="rect" id="node2" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a9790204d4835fd75b6fde9b23450c309" title="spp::malloc_chunk_header\l::chunksize" alt="" coords="186,5,367,44"/>
-<area shape="rect" id="node3" href="$d9/db3/classspp_1_1malloc__state.html#ad91a71525865ec762f28c775c9cdedac" title="spp::malloc_state::\lis_small" alt="" coords="210,68,342,107"/>
-<area shape="rect" id="node4" href="$d9/db3/classspp_1_1malloc__state.html#a449a6f71d096d970ac84698a0a34ee9d" title="spp::malloc_state::\lmark_inuse_foot" alt="" coords="210,131,342,169"/>
-<area shape="rect" id="node5" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a98823660a56ed72d24b32ac957e1de4f" title="spp::malloc_chunk_header\l::chunk_plus_offset" alt="" coords="186,193,367,232"/>
-<area shape="rect" id="node6" href="$d9/db3/classspp_1_1malloc__state.html#aa2d94fb4ce8627bd545742fc653f258f" title="spp::malloc_state::\lcheck_mmapped_chunk" alt="" coords="193,256,359,295"/>
-</map>

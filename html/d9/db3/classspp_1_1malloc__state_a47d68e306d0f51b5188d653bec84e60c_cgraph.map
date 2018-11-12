@@ -1,7 +1,0 @@
-<map id="spp::malloc_state::unlink_large_chunk" name="spp::malloc_state::unlink_large_chunk">
-<area shape="rect" id="node2" href="$d9/db3/classspp_1_1malloc__state.html#a6183f88aca62e7450fa22a9bc3912fd0" title="spp::malloc_state::\lrtcheck" alt="" coords="190,5,322,44"/>
-<area shape="rect" id="node3" href="$d9/db3/classspp_1_1malloc__state.html#a54cf9bc14c99608c3c4703dbc08113b3" title="spp::malloc_state::\lok_address" alt="" coords="190,68,322,107"/>
-<area shape="rect" id="node4" href="$d9/db3/classspp_1_1malloc__state.html#a368c528cb2131f61fc54f908ee0a7244" title="spp::malloc_state::\ltreebin_at" alt="" coords="190,131,322,169"/>
-<area shape="rect" id="node5" href="$d9/db3/classspp_1_1malloc__state.html#aaed5553e800ff1e57a9e482cd6877d36" title="spp::malloc_state::\lclear_treemap" alt="" coords="190,193,322,232"/>
-<area shape="rect" id="node6" href="$d9/db3/classspp_1_1malloc__state.html#ad3da5a9bf4aac7c01b5d254f9dec05c7" title="spp::malloc_state::\lidx2bit" alt="" coords="370,193,503,232"/>
-</map>

@@ -1,4 +1,0 @@
-<map id="async::detail::basic_task&lt; Result &gt;" name="async::detail::basic_task&lt; Result &gt;">
-<area shape="rect" id="node2" href="$d5/d56/classasync_1_1shared__task.html" title="{async::shared_task\l\&lt; Result \&gt;\n||+ shared_task()\l+ get()\l+ then()\l+ then()\l}" alt="" coords="5,233,142,360"/>
-<area shape="rect" id="node3" href="$d0/d98/classasync_1_1task.html" title="{async::task\&lt; Result \&gt;\n||+ task()\l+ task()\l+ operator=()\l+ get()\l+ then()\l+ then()\l+ share()\l}" alt="" coords="166,220,315,373"/>
-</map>
