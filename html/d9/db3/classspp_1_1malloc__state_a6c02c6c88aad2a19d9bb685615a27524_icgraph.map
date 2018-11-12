@@ -1,0 +1,10 @@
+<map id="spp::malloc_state::_malloc" name="spp::malloc_state::_malloc">
+<area shape="rect" id="node2" href="$d1/d8d/namespacespp.html#acfe07dadf48ebe9a83664ee8e8d9fb08" title="spp::mspace_malloc" alt="" coords="186,89,329,115"/>
+<area shape="rect" id="node3" href="$dd/d43/classspp_1_1spp__allocator.html#adf48575cf452ef23c813d61079a46df8" title="spp::spp_allocator\l::allocate" alt="" coords="384,20,513,59"/>
+<area shape="rect" id="node4" href="$d9/db3/classspp_1_1malloc__state.html#af91f59ed2adf8f6b4626a00bcdca402c" title="spp::malloc_state::\linternal_malloc" alt="" coords="382,83,515,121"/>
+<area shape="rect" id="node8" href="$d1/d8d/namespacespp.html#a052e99d014bfd106bd7dfaa9f080909b" title="spp::mspace_realloc" alt="" coords="377,159,520,184"/>
+<area shape="rect" id="node5" href="$d9/db3/classspp_1_1malloc__state.html#a2bc26a09f2678723c01ea4be6f93c2f6" title="spp::malloc_state::\linternal_memalign" alt="" coords="571,5,704,44"/>
+<area shape="rect" id="node6" href="$d9/db3/classspp_1_1malloc__state.html#a8a02edd5571fbdd2af38963209094ac9" title="spp::malloc_state::\lialloc" alt="" coords="571,68,704,107"/>
+<area shape="rect" id="node7" href="$d1/d8d/namespacespp.html#a9a9476d3e3c101c59e6036f61da67aca" title="spp::mspace_calloc" alt="" coords="568,131,707,156"/>
+<area shape="rect" id="node9" href="$dd/d43/classspp_1_1spp__allocator.html#aadc82769b68b3261f1f11c6d88f402a6" title="spp::spp_allocator\l::reallocate" alt="" coords="573,180,702,219"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="async::detail::set_thread_wait_handler" name="async::detail::set_thread_wait_handler">
+<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#ac61bb5edc9e6ceb368f368150637dd9d" title="async::set_thread_wait\l_handler" alt="" coords="203,5,361,44"/>
+<area shape="rect" id="node4" href="$d8/dfb/namespaceasync_1_1detail.html#aa99e63c293aa6da1e7fb51b40de49301" title="async::detail::worker\l_thread" alt="" coords="210,68,353,107"/>
+<area shape="rect" id="node3" href="$d0/d5b/classasync_1_1task__run__handle.html#a4c45dd424ad8b4acf80fc73b12589f6e" title="async::task_run_handle\l::run_with_wait_handler" alt="" coords="409,5,571,44"/>
+<area shape="rect" id="node5" href="$d8/dfb/namespaceasync_1_1detail.html#a135ad49c64c78e1e80521325f1bfdf09" title="async::detail::recursive\l_spawn_worker_thread" alt="" coords="410,68,570,107"/>
+<area shape="rect" id="node6" href="$d6/d57/classasync_1_1threadpool__scheduler.html#adf7467fda9f56e7a09ff4480f9a2e8fc" title="async::threadpool_scheduler\l::threadpool_scheduler" alt="" coords="619,68,811,107"/>
+</map>

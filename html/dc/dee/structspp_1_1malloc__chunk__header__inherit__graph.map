@@ -1,0 +1,4 @@
+<map id="spp::malloc_chunk_header" name="spp::malloc_chunk_header">
+<area shape="rect" id="node2" href="$dc/d26/structspp_1_1malloc__chunk.html" title="{spp::malloc_chunk\n|+ _fd\l+ _bk\l|+ set_free_with_pinuse()\l+ overhead_for()\l+ calloc_must_clear()\l}" alt="" coords="5,293,173,407"/>
+<area shape="rect" id="node3" href="$d4/d1a/structspp_1_1malloc__tree__chunk.html" title="{spp::malloc_tree_chunk\n|+ _fd\l+ _bk\l+ _child\l+ _parent\l+ _index\l|+ leftmost_child()\l}" alt="" coords="197,287,360,413"/>
+</map>

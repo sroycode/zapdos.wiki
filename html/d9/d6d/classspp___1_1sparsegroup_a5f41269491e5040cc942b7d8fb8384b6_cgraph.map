@@ -1,0 +1,19 @@
+<map id="spp_::sparsegroup::erase" name="spp_::sparsegroup::erase">
+<area shape="rect" id="node2" href="$d9/d6d/classspp___1_1sparsegroup.html#a928a9754662bc7445299fae0b0117a76" title="spp_::sparsegroup::\l_bmtest" alt="" coords="193,193,332,232"/>
+<area shape="rect" id="node3" href="$d9/d6d/classspp___1_1sparsegroup.html#a5b38c27a03f3f5458c0ae0bc43c1bb85" title="spp_::sparsegroup::\l_num_items" alt="" coords="764,251,904,289"/>
+<area shape="rect" id="node4" href="$d9/d6d/classspp___1_1sparsegroup.html#a78f024cf443e698698fdcefa8b793b0a" title="spp_::sparsegroup::\lclear" alt="" coords="380,131,519,169"/>
+<area shape="rect" id="node9" href="$d9/d6d/classspp___1_1sparsegroup.html#a024bdc68374d08d41bdf6ad6988848df" title="spp_::sparsegroup::\l_group_erase" alt="" coords="193,308,332,347"/>
+<area shape="rect" id="node12" href="$d9/d6d/classspp___1_1sparsegroup.html#ad4e5eaba3b333a48b4e73a2de761848a" title="spp_::sparsegroup::\lpos_to_offset" alt="" coords="193,423,332,461"/>
+<area shape="rect" id="node16" href="$d9/d6d/classspp___1_1sparsegroup.html#a6a6378932e87bca8150f126a0759b05e" title="spp_::sparsegroup::\l_decr_num_items" alt="" coords="193,485,332,524"/>
+<area shape="rect" id="node17" href="$d9/d6d/classspp___1_1sparsegroup.html#a3801267f7b6b0fb4aa034427c1fec903" title="spp_::sparsegroup::\l_bmclear" alt="" coords="193,548,332,587"/>
+<area shape="rect" id="node18" href="$d9/d6d/classspp___1_1sparsegroup.html#a64d1f97bae89640de84fc485ff36c1cc" title="spp_::sparsegroup::\l_bme_set" alt="" coords="193,611,332,649"/>
+<area shape="rect" id="node5" href="$d9/d6d/classspp___1_1sparsegroup.html#a2ba5ea3fb723dfca2bc88ebc7001df20" title="spp_::sparsegroup::\l_free_group" alt="" coords="568,193,707,232"/>
+<area shape="rect" id="node6" href="$d9/d6d/classspp___1_1sparsegroup.html#ac0e6bedc4566a34bdd192ff7816cead4" title="spp_::sparsegroup::\l_num_alloc" alt="" coords="568,5,707,44"/>
+<area shape="rect" id="node7" href="$d9/d6d/classspp___1_1sparsegroup.html#a36e811ade85d507c0e33ccfe78407a65" title="spp_::sparsegroup::\l_set_num_items" alt="" coords="568,68,707,107"/>
+<area shape="rect" id="node8" href="$d9/d6d/classspp___1_1sparsegroup.html#a23c8c5b64b9d052ef7227c0f4426889a" title="spp_::sparsegroup::\l_set_num_alloc" alt="" coords="568,131,707,169"/>
+<area shape="rect" id="node10" href="$d9/d6d/classspp___1_1sparsegroup.html#a06dcd2e159c92e21ab01dd02c1ae4aee" title="spp_::sparsegroup::\l_group_erase_aux" alt="" coords="380,251,519,289"/>
+<area shape="rect" id="node11" href="$d9/d6d/classspp___1_1sparsegroup.html#ae5c7f8b77c01a756c17df8ada0a75a65" title="spp_::sparsegroup::\l_sizing" alt="" coords="568,308,707,347"/>
+<area shape="rect" id="node13" href="$d9/d6d/classspp___1_1sparsegroup.html#a7c926ba457b96f05b3c1937310db5434" title="spp_::sparsegroup::\l_pos_to_offset" alt="" coords="380,423,519,461"/>
+<area shape="rect" id="node14" href="$d4/d23/namespacespp__.html#a57969893429e1f4fc8004b2d3337e7f8" title="spp_::spp_popcount" alt="" coords="567,429,708,455"/>
+<area shape="rect" id="node15" href="$d4/d23/namespacespp__.html#aef4c5939e9734b3c16810be59cb654a4" title="spp_::s_spp_popcount\l_default" alt="" coords="756,423,912,461"/>
+</map>

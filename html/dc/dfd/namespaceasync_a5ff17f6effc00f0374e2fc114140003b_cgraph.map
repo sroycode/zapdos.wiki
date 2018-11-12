@@ -1,0 +1,6 @@
+<map id="async::parallel_invoke" name="async::parallel_invoke">
+<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#ae04667b63b8eaf1d7c1ad75ea3152100" title="async::parallel_invoke" alt="" coords="214,5,367,31"/>
+<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#aa1b87ad896d8a5713bdceec2f6c00356" title="async::default_scheduler" alt="" coords="206,55,375,80"/>
+<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#a866623ad548e6c3bcf897a9d92fd4007" title="async::default_threadpool\l_scheduler" alt="" coords="423,48,597,87"/>
+<area shape="rect" id="node5" href="$d1/da7/classasync_1_1detail_1_1singleton.html#a0a6c7a612a45b9c38faead8060b97d7a" title="async::detail::singleton\l::get_instance" alt="" coords="645,48,801,87"/>
+</map>

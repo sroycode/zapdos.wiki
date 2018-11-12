@@ -1,0 +1,9 @@
+<map id="async::hardware_concurrency" name="async::hardware_concurrency">
+<area shape="rect" id="node2" href="$d8/dfb/namespaceasync_1_1detail.html#a92e4b1739a47eea753a300d6942ce1ed" title="async::detail::auto\l_grain_size" alt="" coords="277,23,406,61"/>
+<area shape="rect" id="node7" href="$df/dc1/classasync_1_1detail_1_1auto__partitioner__impl.html#ae47bb71f6450684a9347f624180376b5" title="async::detail::auto\l_partitioner_impl::split" alt="" coords="266,85,417,124"/>
+<area shape="rect" id="node8" href="$de/d61/classasync_1_1detail_1_1default__scheduler__impl.html#af58642c4805964b1af1554b45664deca" title="async::detail::default\l_scheduler_impl::get_num\l_threads" alt="" coords="253,148,430,200"/>
+<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#a958d99563749b98104a4c69e8cb85d86" title="async::static_partitioner" alt="" coords="478,5,640,31"/>
+<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#a6576413300ea9b6d2643e7cacc3b2aae" title="async::auto_partitioner" alt="" coords="481,55,637,80"/>
+<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#a880299f646adfdc259d3ba8e3c60f5e2" title="async::to_partitioner" alt="" coords="695,29,836,55"/>
+<area shape="rect" id="node6" href="$dc/dfd/namespaceasync.html#a25a93f50301bdedadeedf4b9f4797338" title="async::auto_partitioner" alt="" coords="688,79,844,104"/>
+</map>

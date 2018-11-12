@@ -1,0 +1,5 @@
+<map id="async::detail::fake_void_to_void" name="async::detail::fake_void_to_void">
+<area shape="rect" id="node2" href="$d0/d98/classasync_1_1task.html#abc1080d720e1bb7ca0c90af4a8931aa0" title="async::task::get" alt="" coords="205,5,319,31"/>
+<area shape="rect" id="node3" href="$d5/d56/classasync_1_1shared__task.html#a3fed179a1f16ac3d3b162a7b06d65d1d" title="async::shared_task::get" alt="" coords="181,55,344,80"/>
+<area shape="rect" id="node4" href="$d9/dba/classasync_1_1local__task.html#a916f0fe1ed46bc56f153a60e0c4646de" title="async::local_task::get" alt="" coords="188,104,337,129"/>
+</map>

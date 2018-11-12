@@ -1,0 +1,6 @@
+<map id="spp::malloc_state" name="spp::malloc_state">
+<area shape="rect" id="node2" href="$d5/d81/structspp_1_1malloc__segment.html" title="{spp::malloc_segment\n|+ _base\l+ _sflags\l|+ is_mmapped_segment()\l+ is_extern_segment()\l}" alt="" coords="196,421,372,521"/>
+<area shape="rect" id="node5" href="$d3/de5/structspp_1_1malloc__chunk__header.html" title="{spp::malloc_chunk_header\n||+ set_size_and_pinuse\l_of_free_chunk()\l+ set_foot()\l+ cinuse()\l+ pinuse()\l+ flag4inuse()\l+ is_inuse()\l+ is_mmapped()\l+ chunksize()\l+ clear_pinuse()\l+ set_flag4()\land 6 more...\l}" alt="" coords="370,153,550,373"/>
+<area shape="rect" id="node4" href="$d4/d1a/structspp_1_1malloc__tree__chunk.html" title="{spp::malloc_tree_chunk\n|+ _index\l|+ leftmost_child()\l}" alt="" coords="254,581,416,655"/>
+<area shape="rect" id="node6" href="$dc/d26/structspp_1_1malloc__chunk.html" title="{spp::malloc_chunk\n||+ set_free_with_pinuse()\l+ overhead_for()\l+ calloc_must_clear()\l}" alt="" coords="520,568,688,668"/>
+</map>

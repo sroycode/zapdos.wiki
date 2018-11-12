@@ -1,0 +1,6 @@
+<map id="async::detail::auto_grain_size" name="async::detail::auto_grain_size">
+<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#a958d99563749b98104a4c69e8cb85d86" title="async::static_partitioner" alt="" coords="182,5,344,31"/>
+<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#a6576413300ea9b6d2643e7cacc3b2aae" title="async::auto_partitioner" alt="" coords="185,55,341,80"/>
+<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#a880299f646adfdc259d3ba8e3c60f5e2" title="async::to_partitioner" alt="" coords="399,29,540,55"/>
+<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#a25a93f50301bdedadeedf4b9f4797338" title="async::auto_partitioner" alt="" coords="392,79,548,104"/>
+</map>

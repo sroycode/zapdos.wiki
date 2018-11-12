@@ -1,0 +1,4 @@
+<map id="async::detail::thread_data_t" name="async::detail::thread_data_t">
+<area shape="rect" id="node2" href="$d6/dba/classasync_1_1detail_1_1work__steal__queue.html" title="{async::detail::work\l_steal_queue\n|&#45; array\l&#45; top\l&#45; bottom\l|+ work_steal_queue()\l+ ~work_steal_queue()\l+ push()\l+ pop()\l+ steal()\l&#45; to_signed()\l}" alt="" coords="5,5,163,185"/>
+<area shape="rect" id="node3" href="$d2/d82/classasync_1_1detail_1_1task__wait__event.html" title="{async::detail::task\l_wait_event\n|&#45; m\l&#45; c\l&#45; event_mask\l|+ task_wait_event()\l+ wait()\l+ try_wait()\l+ signal()\l}" alt="" coords="188,19,325,172"/>
+</map>

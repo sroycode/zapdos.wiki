@@ -1,0 +1,22 @@
+<map id="internal.h" name="internal.h">
+<area shape="rect" id="node14" href="$d9/d39/async_09_09_8h.html" title="async++.h" alt="" coords="989,79,1072,104"/>
+<area shape="rect" id="node37" href="$d4/d0b/singleton_8h.html" title="singleton.h" alt="" coords="1519,79,1605,104"/>
+<area shape="rect" id="node38" href="$d6/d0a/task__wait__event_8h.html" title="task_wait_event.h" alt="" coords="1629,79,1757,104"/>
+<area shape="rect" id="node39" href="$da/d73/fifo__queue_8h.html" title="fifo_queue.h" alt="" coords="1781,79,1876,104"/>
+<area shape="rect" id="node40" href="$df/dc8/work__steal__queue_8h.html" title="work_steal_queue.h" alt="" coords="1900,79,2040,104"/>
+<area shape="rect" id="node21" href="$dd/dff/traits_8h.html" title="async++/traits.h" alt="" coords="808,159,924,184"/>
+<area shape="rect" id="node22" href="$d5/d47/aligned__alloc_8h.html" title="async++/aligned_alloc.h" alt="" coords="948,159,1112,184"/>
+<area shape="rect" id="node23" href="$d1/d3d/ref__count_8h.html" title="async++/ref_count.h" alt="" coords="1136,159,1278,184"/>
+<area shape="rect" id="node24" href="$d7/dc8/scheduler__fwd_8h.html" title="async++/scheduler_fwd.h" alt="" coords="1302,159,1475,184"/>
+<area shape="rect" id="node25" href="$d9/d0e/continuation__vector_8h.html" title="async++/continuation\l_vector.h" alt="" coords="1499,152,1646,191"/>
+<area shape="rect" id="node26" href="$d6/d49/task__base_8h.html" title="async++/task_base.h" alt="" coords="1671,159,1818,184"/>
+<area shape="rect" id="node27" href="$d2/dd8/scheduler_8h.html" title="async++/scheduler.h" alt="" coords="1842,159,1986,184"/>
+<area shape="rect" id="node28" href="$db/da4/task_8h.html" title="async++/task.h" alt="" coords="2009,159,2120,184"/>
+<area shape="rect" id="node29" href="$dd/d5d/when__all__any_8h.html" title="async++/when_all_any.h" alt="" coords="2144,159,2311,184"/>
+<area shape="rect" id="node30" href="$d0/d09/cancel_8h.html" title="async++/cancel.h" alt="" coords="2336,159,2461,184"/>
+<area shape="rect" id="node31" href="$d1/d12/range_8h.html" title="async++/range.h" alt="" coords="2484,159,2605,184"/>
+<area shape="rect" id="node32" href="$df/dcf/partitioner_8h.html" title="async++/partitioner.h" alt="" coords="2630,159,2775,184"/>
+<area shape="rect" id="node33" href="$d1/d2a/parallel__invoke_8h.html" title="async++/parallel_invoke.h" alt="" coords="2798,159,2974,184"/>
+<area shape="rect" id="node34" href="$da/d1e/parallel__for_8h.html" title="async++/parallel_for.h" alt="" coords="2998,159,3150,184"/>
+<area shape="rect" id="node35" href="$de/de2/parallel__reduce_8h.html" title="async++/parallel_reduce.h" alt="" coords="3175,159,3352,184"/>
+</map>

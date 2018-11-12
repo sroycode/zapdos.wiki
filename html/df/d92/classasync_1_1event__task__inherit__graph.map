@@ -1,0 +1,4 @@
+<map id="async::event_task&lt; Result &gt;" name="async::event_task&lt; Result &gt;">
+<area shape="rect" id="node3" href="$db/dab/classasync_1_1event__task.html" title="{async::event_task\&lt;\l async::when_any_result\l\&lt; Result \&gt; \&gt;\n||+ event_task()\l+ event_task()\l+ operator=()\l+ set()\l+ set()\l}" alt="" coords="5,436,173,589"/>
+<area shape="rect" id="node2" href="$df/dae/classasync_1_1detail_1_1basic__event.html" title="{async::detail::basic\l_event\&lt; Result \&gt;\n|&#45; internal_task\l|+ basic_event()\l+ operator=()\l+ basic_event()\l+ ~basic_event()\l+ get_task()\l+ set_exception()\l&#45; set_internal()\l}" alt="" coords="22,5,156,172"/>
+</map>

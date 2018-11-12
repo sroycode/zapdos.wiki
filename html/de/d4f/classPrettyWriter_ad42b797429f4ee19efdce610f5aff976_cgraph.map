@@ -1,0 +1,10 @@
+<map id="PrettyWriter::Int64" name="PrettyWriter::Int64">
+<area shape="rect" id="node2" href="$de/d4f/classPrettyWriter.html#a09709ffa3b545e007631ecfd35029843" title="PrettyWriter::PrettyPrefix" alt="" coords="182,5,350,31"/>
+<area shape="rect" id="node7" href="$d0/d88/classWriter.html#aa58d3f80c06394648de5055ecfb41587" title="Writer::WriteInt64" alt="" coords="203,55,328,80"/>
+<area shape="rect" id="node3" href="$de/d4f/classPrettyWriter.html#a6f244ecc94fd5b134d424033b1574b7e" title="PrettyWriter::WriteIndent" alt="" coords="398,5,564,31"/>
+<area shape="rect" id="node4" href="$d2/d33/filewritestream_8h.html#a5c9b0f0e6249be2acf7f3505c295c132" title="Implement specialized version of PutN() with memset() for better performance. " alt="" coords="612,5,663,31"/>
+<area shape="rect" id="node5" href="$db/d85/classFileWriteStream.html#ad9ec108b24316a2c1c83c6ddc75d308a" title="FileWriteStream::PutN" alt="" coords="711,5,865,31"/>
+<area shape="rect" id="node6" href="$db/d85/classFileWriteStream.html#a939fbf183ba36464c5e0837df4329d37" title="FileWriteStream::Flush" alt="" coords="913,5,1070,31"/>
+<area shape="rect" id="node8" href="$d8/d95/stream_8h.html#aa817b00a466bb84d96c5de1616436c95" title="Reserve n characters for writing to a stream. " alt="" coords="436,55,527,80"/>
+<area shape="rect" id="node9" href="$de/d06/encodings_8h.html#ad57ba7f2912c5509924b69dec7db4396" title="Write character to a stream, presuming buffer is reserved. " alt="" coords="439,104,523,129"/>
+</map>

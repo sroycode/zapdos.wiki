@@ -1,0 +1,8 @@
+<map id="async::auto_partitioner" name="async::auto_partitioner">
+<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#a6576413300ea9b6d2643e7cacc3b2aae" title="async::auto_partitioner" alt="" coords="210,12,366,37"/>
+<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#a4ac8d62aa327fea5d56a262b7ef7c197" title="async::make_range" alt="" coords="219,61,357,87"/>
+<area shape="rect" id="node6" href="$d0/d2c/classasync_1_1range.html#a54434c252e17e4d052f673c4d2bcb1bf" title="async::range::begin" alt="" coords="219,111,357,136"/>
+<area shape="rect" id="node7" href="$d0/d2c/classasync_1_1range.html#a0d792ddbb7b8d88d648641cbd0aca2d3" title="async::range::end" alt="" coords="224,160,351,185"/>
+<area shape="rect" id="node3" href="$d8/dfb/namespaceasync_1_1detail.html#a92e4b1739a47eea753a300d6942ce1ed" title="async::detail::auto\l_grain_size" alt="" coords="414,5,543,44"/>
+<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#adb16f83a6796e486abb580ee50a29f4d" title="async::hardware_concurrency" alt="" coords="591,12,790,37"/>
+</map>

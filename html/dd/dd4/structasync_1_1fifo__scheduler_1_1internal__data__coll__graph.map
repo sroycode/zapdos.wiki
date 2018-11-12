@@ -1,0 +1,5 @@
+<map id="async::fifo_scheduler::internal_data" name="async::fifo_scheduler::internal_data">
+<area shape="rect" id="node2" href="$df/d2a/classasync_1_1detail_1_1fifo__queue.html" title="{async::detail::fifo\l_queue\n||+ fifo_queue()\l+ ~fifo_queue()\l+ push()\l+ pop()\l}" alt="" coords="18,729,139,856"/>
+<area shape="rect" id="node3" href="$d5/d3c/classasync_1_1detail_1_1aligned__array.html" title="{async::detail::aligned\l_array\&lt; void *, LIBASYNC\l_CACHELINE_SIZE \&gt;\n|&#45; ptr\l|+ aligned_array()\l+ aligned_array()\l+ aligned_array()\l+ aligned_array()\l+ operator=()\l+ operator=()\l+ ~aligned_array()\l+ operator[]()\l+ size()\l+ get()\l+ operator bool()\l}" alt="" coords="74,435,251,668"/>
+<area shape="rect" id="node5" href="$d5/d3c/classasync_1_1detail_1_1aligned__array.html" title="{async::detail::aligned\l_array\&lt; T, Align \&gt;\n||+ aligned_array()\l+ aligned_array()\l+ aligned_array()\l+ aligned_array()\l+ operator=()\l+ operator=()\l+ ~aligned_array()\l+ operator[]()\l+ size()\l+ get()\l+ operator bool()\l}" alt="" coords="167,140,313,360"/>
+</map>

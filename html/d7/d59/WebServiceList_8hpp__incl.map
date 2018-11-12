@@ -1,0 +1,26 @@
+<map id="WebServiceList.hpp" name="WebServiceList.hpp">
+<area shape="rect" id="node2" href="$d7/dca/NotFoundService_8hpp.html" title="query/NotFoundService.hpp" alt="" coords="717,299,905,324"/>
+<area shape="rect" id="node12" href="$d4/d9b/HelpQuery_8hpp.html" title="query/HelpQuery.hpp" alt="" coords="2463,445,2610,471"/>
+<area shape="rect" id="node17" href="$dd/df6/QueryBase_8hpp.html" title="query/QueryBase.hpp" alt="" coords="1442,299,1593,324"/>
+<area shape="rect" id="node40" href="$de/d1e/InfoService_8hpp.html" title="query/InfoService.hpp" alt="" coords="1242,79,1393,104"/>
+<area shape="rect" id="node41" href="$d7/d77/StaticFileService_8hpp.html" title="query/StaticFileService.hpp" alt="" coords="999,79,1183,104"/>
+<area shape="rect" id="node42" href="$df/db8/query_2ProfileService_8hpp.html" title="query/ProfileService.hpp" alt="" coords="1802,152,1969,177"/>
+<area shape="rect" id="node45" href="$d7/da7/query_2LookupRecordService_8hpp.html" title="query/LookupRecordService.hpp" alt="" coords="1277,152,1492,177"/>
+<area shape="rect" id="node48" href="$d8/dff/query_2PhotonService_8hpp.html" title="query/PhotonService.hpp" alt="" coords="1620,79,1791,104"/>
+<area shape="rect" id="node3" href="$d4/dd9/ServiceBase_8hpp.html" title="query/ServiceBase.hpp" alt="" coords="625,372,784,397"/>
+<area shape="rect" id="node6" href="$da/df2/BaseUtils_8hpp.html" title="utils/BaseUtils.hpp" alt="" coords="1504,445,1635,471"/>
+<area shape="rect" id="node18" href="$d9/dc3/SharedTable_8hpp.html" title="utils/SharedTable.hpp" alt="" coords="814,445,963,471"/>
+<area shape="rect" id="node28" href="$d9/d39/async_09_09_8h.html" title="async++.h" alt="" coords="1786,445,1868,471"/>
+<area shape="rect" id="node35" href="$d1/dab/ProtoForm_8hpp.html" title="query/ProtoForm.hpp" alt="" coords="1851,372,1998,397"/>
+<area shape="rect" id="node38" href="$df/d5b/ProtoJson_8hpp.html" title="query/ProtoJson.hpp" alt="" coords="2072,372,2217,397"/>
+<area shape="rect" id="node39" href="$d9/d27/HttpClient_8hpp.html" title="HttpClient.hpp" alt="" coords="1366,372,1472,397"/>
+<area shape="rect" id="node20" href="$d9/df1/SharedCounter_8hpp.html" title="utils/SharedCounter.hpp" alt="" coords="1193,519,1357,544"/>
+<area shape="rect" id="node21" href="$d5/df0/SharedPairMap_8hpp.html" title="utils/SharedPairMap.hpp" alt="" coords="801,519,968,544"/>
+<area shape="rect" id="node23" href="$dc/d56/SharedMap_8hpp.html" title="utils/SharedMap.hpp" alt="" coords="23,519,167,544"/>
+<area shape="rect" id="node24" href="$d1/dd7/StoreLevel_8hpp.html" title="store/StoreLevel.hpp" alt="" coords="191,519,335,544"/>
+<area shape="rect" id="node25" href="$dd/d31/CacheContainer_8hpp.html" title="store/CacheContainer.hpp" alt="" coords="992,519,1168,544"/>
+<area shape="rect" id="node43" href="$df/df0/HrpcClient_8hpp.html" title="hrpc/HrpcClient.hpp" alt="" coords="1099,299,1238,324"/>
+<area shape="rect" id="node44" href="$de/d43/store_2ProfileService_8hpp.html" title="store/ProfileService.hpp" alt="" coords="1758,225,1920,251"/>
+<area shape="rect" id="node46" href="$dd/dc1/store_2LookupRecordService_8hpp.html" title="store/LookupRecordService.hpp" alt="" coords="1421,225,1633,251"/>
+<area shape="rect" id="node49" href="$d6/d08/store_2PhotonService_8hpp.html" title="store/PhotonService.hpp" alt="" coords="1993,152,2160,177"/>
+</map>

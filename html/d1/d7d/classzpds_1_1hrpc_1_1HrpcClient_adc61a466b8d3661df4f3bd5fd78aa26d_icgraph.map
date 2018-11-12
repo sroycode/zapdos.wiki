@@ -1,0 +1,7 @@
+<map id="zpds::hrpc::HrpcClient::SendToRemote" name="zpds::hrpc::HrpcClient::SendToRemote">
+<area shape="rect" id="node2" href="$de/de7/classzpds_1_1hrpc_1_1RemoteKeeper.html#ac5bb9867e65edc20cf2a4f7c5c9a31ad" title="zpds::hrpc::RemoteKeeper\l::HostUpdate" alt="" coords="206,5,386,44"/>
+<area shape="rect" id="node3" href="$da/d16/classzpds_1_1hrpc_1_1SyncServer.html#a3e3846d257a66d3de095bb889a5df338" title="zpds::hrpc::SyncServer\l::SyncFromMaster" alt="" coords="434,63,593,101"/>
+<area shape="rect" id="node4" href="$de/de7/classzpds_1_1hrpc_1_1RemoteKeeper.html#a21ba49eaf7b6a4d61c15e7442bbb8401" title="zpds::hrpc::RemoteKeeper\l::MasterUpdate" alt="" coords="206,120,386,159"/>
+<area shape="rect" id="node5" href="$da/d16/classzpds_1_1hrpc_1_1SyncServer.html#af9590aadaa8379c335d9a5a3f4e5fbd0" title="zpds::hrpc::SyncServer\l::SyncFirst" alt="" coords="216,183,375,221"/>
+<area shape="rect" id="node6" href="$da/d16/classzpds_1_1hrpc_1_1SyncServer.html#a7ade73e8a42cca4683435ac8dba3f9a6" title="zpds::hrpc::SyncServer\l::CompareLog" alt="" coords="216,245,375,284"/>
+</map>

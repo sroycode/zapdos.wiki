@@ -1,0 +1,4 @@
+<map id="async::detail::when_any_state&lt; Result &gt;" name="async::detail::when_any_state&lt; Result &gt;">
+<area shape="rect" id="node2" href="$df/d93/structasync_1_1detail_1_1ref__count__base.html" title="{async::detail::ref\l_count_base\&lt; when_any\l_state\&lt; Result \&gt; \&gt;\n|+ ref_count\l|+ ref_count_base()\l+ add_ref()\l+ remove_ref()\l+ add_ref_unlocked()\l+ is_unique_ref()\l}" alt="" coords="9,207,179,360"/>
+<area shape="rect" id="node3" href="$df/d93/structasync_1_1detail_1_1ref__count__base.html" title="{async::detail::ref\l_count_base\&lt; T, Deleter \&gt;\n|+ ref_count\l|+ ref_count_base()\l+ add_ref()\l+ remove_ref()\l+ add_ref_unlocked()\l+ is_unique_ref()\l}" alt="" coords="5,5,183,145"/>
+</map>

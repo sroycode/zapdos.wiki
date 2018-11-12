@@ -1,0 +1,8 @@
+<map id="spp::malloc_state::unlink_first_small_chunk" name="spp::malloc_state::unlink_first_small_chunk">
+<area shape="rect" id="node2" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a9790204d4835fd75b6fde9b23450c309" title="spp::malloc_chunk_header\l::chunksize" alt="" coords="220,5,401,44"/>
+<area shape="rect" id="node3" href="$d9/db3/classspp_1_1malloc__state.html#a13b7d73cc90dc6bdd5c0532a74db643a" title="spp::malloc_state::\lsmall_index2size" alt="" coords="244,68,377,107"/>
+<area shape="rect" id="node4" href="$d9/db3/classspp_1_1malloc__state.html#ab5e72302ddf21426346d72d01c492f58" title="spp::malloc_state::\lclear_smallmap" alt="" coords="244,131,377,169"/>
+<area shape="rect" id="node6" href="$d9/db3/classspp_1_1malloc__state.html#a6183f88aca62e7450fa22a9bc3912fd0" title="spp::malloc_state::\lrtcheck" alt="" coords="244,193,377,232"/>
+<area shape="rect" id="node7" href="$d9/db3/classspp_1_1malloc__state.html#a54cf9bc14c99608c3c4703dbc08113b3" title="spp::malloc_state::\lok_address" alt="" coords="244,256,377,295"/>
+<area shape="rect" id="node5" href="$d9/db3/classspp_1_1malloc__state.html#ad3da5a9bf4aac7c01b5d254f9dec05c7" title="spp::malloc_state::\lidx2bit" alt="" coords="449,131,581,169"/>
+</map>

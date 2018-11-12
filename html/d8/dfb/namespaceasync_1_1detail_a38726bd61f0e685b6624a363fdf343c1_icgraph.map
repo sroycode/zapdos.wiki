@@ -1,0 +1,8 @@
+<map id="async::detail::invoke_fake_void" name="async::detail::invoke_fake_void">
+<area shape="rect" id="node2" href="$d4/de6/structasync_1_1detail_1_1root__exec__func.html#a672d908b457787b03b3ff8071c0613ce" title="async::detail::root\l_exec_func::operator()" alt="" coords="212,5,367,44"/>
+<area shape="rect" id="node3" href="$db/d54/structasync_1_1detail_1_1continuation__exec__func.html#a0af31e24dc6920b1d0ef0ae0b69178ff" title="async::detail::continuation\l_exec_func::operator()" alt="" coords="202,68,377,107"/>
+<area shape="rect" id="node4" href="$de/de1/structasync_1_1detail_1_1continuation__exec__func_3_01Sched_00_01Parent_00_01Result_00_01Func_00_01true_00_01false_01_4.html#a48d2fb9022b255756d14227edcb2fd25" title="async::detail::continuation\l_exec_func\&lt; Sched, Parent,\l Result, Func, true, false\l \&gt;::operator()" alt="" coords="195,131,384,196"/>
+<area shape="rect" id="node5" href="$df/d78/structasync_1_1detail_1_1continuation__exec__func_3_01Sched_00_01Parent_00_01Result_00_01Func_00_01false_00_01true_01_4.html#a6073ea2ed8a3d246d6bc5c2830df9285" title="async::detail::continuation\l_exec_func\&lt; Sched, Parent,\l Result, Func, false, true\l \&gt;::operator()" alt="" coords="195,220,384,285"/>
+<area shape="rect" id="node6" href="$d7/d17/structasync_1_1detail_1_1continuation__exec__func_3_01Sched_00_01Parent_00_01Result_00_01Func_00_01true_00_01true_01_4.html#aa5aab19e8007798f471f16a29b06c126" title="async::detail::continuation\l_exec_func\&lt; Sched, Parent,\l Result, Func, true, true\l \&gt;::operator()" alt="" coords="195,309,384,375"/>
+<area shape="rect" id="node7" href="$d8/dfb/namespaceasync_1_1detail.html#ad15204a427048381fe18dd3cb4f1884c" title="async::detail::invoke\l_fake_void" alt="" coords="219,399,360,437"/>
+</map>

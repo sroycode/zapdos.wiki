@@ -1,0 +1,8 @@
+<map id="GenericPointer::GenericPointer" name="GenericPointer::GenericPointer">
+<area shape="rect" id="node2" href="$dd/d8b/classGenericPointer.html#a542a313d11b2296c92420179b9e9cf87" title="Parse a JSON String or its URI fragment representation into tokens. " alt="" coords="260,137,412,163"/>
+<area shape="rect" id="node3" href="$d2/d57/structGenericInsituStringStream.html#afc671072f56eb6e8d9009061c6565dd4" title="GenericInsituStringStream\l::PutBegin" alt="" coords="476,5,654,44"/>
+<area shape="rect" id="node4" href="$de/dae/classGenericPointer_1_1PercentDecodeStream.html#a2fbffff07719607aebc96fed0c9ed715" title="GenericPointer::PercentDecode\lStream::IsValid" alt="" coords="460,68,670,107"/>
+<area shape="rect" id="node5" href="$d2/d57/structGenericInsituStringStream.html#a93702b08ff29c66bde389b0d4e9efa5a" title="GenericInsituStringStream\l::PutEnd" alt="" coords="476,131,654,169"/>
+<area shape="rect" id="node6" href="$de/dae/classGenericPointer_1_1PercentDecodeStream.html#a1708ce7119a976cf3887a2b236ddd42e" title="GenericPointer::PercentDecode\lStream::Tell" alt="" coords="460,193,670,232"/>
+<area shape="rect" id="node7" href="$dd/d8b/classGenericPointer.html#a7c5be92bf67c6e9fd983577fc6047314" title="Check whether a character should be percent&#45;encoded. " alt="" coords="467,256,663,295"/>
+</map>

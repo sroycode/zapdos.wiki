@@ -1,0 +1,11 @@
+<map id="async::detail::task_wait_event::signal" name="async::detail::task_wait_event::signal">
+<area shape="rect" id="node2" href="$d8/dfb/namespaceasync_1_1detail.html#a85116babd72eadf286497ed520a2294a" title="async::detail::generic\l_wait_handler" alt="" coords="188,100,335,139"/>
+<area shape="rect" id="node3" href="$d8/dfb/namespaceasync_1_1detail.html#aef437d66369bc0f932b4522f0f123d5a" title="async::detail::get\l_thread_wait_handler" alt="" coords="383,100,532,139"/>
+<area shape="rect" id="node4" href="$d8/dfb/namespaceasync_1_1detail.html#a61bdb7df68b7650a7a6506a5a66c9d7a" title="async::detail::wait\l_for_task" alt="" coords="596,68,722,107"/>
+<area shape="rect" id="node9" href="$dc/dfd/namespaceasync.html#ac61bb5edc9e6ceb368f368150637dd9d" title="async::set_thread_wait\l_handler" alt="" coords="580,131,738,169"/>
+<area shape="rect" id="node5" href="$de/dd1/structasync_1_1detail_1_1task__base.html#ae1006394daaeae6b5d737cac5f97f033" title="async::detail::task\l_base::wait" alt="" coords="803,68,931,107"/>
+<area shape="rect" id="node6" href="$d8/dfb/classasync_1_1detail_1_1basic__task.html#ae0ade2a816fc0569a4a52762b95c49e5" title="async::detail::basic\l_task::wait" alt="" coords="1007,5,1141,44"/>
+<area shape="rect" id="node7" href="$d8/dfb/classasync_1_1detail_1_1basic__task.html#a885a5c6a69788b25a6584e9c9309e70c" title="async::detail::basic\l_task::get_exception" alt="" coords="1003,68,1146,107"/>
+<area shape="rect" id="node8" href="$de/db7/structasync_1_1detail_1_1task__result.html#a513806bb743c8c38252614a5045bde30" title="async::detail::task\l_result\&lt; internal_result\l \&gt;::wait_and_throw" alt="" coords="996,131,1153,183"/>
+<area shape="rect" id="node10" href="$d0/d5b/classasync_1_1task__run__handle.html#a4c45dd424ad8b4acf80fc73b12589f6e" title="async::task_run_handle\l::run_with_wait_handler" alt="" coords="786,131,948,169"/>
+</map>

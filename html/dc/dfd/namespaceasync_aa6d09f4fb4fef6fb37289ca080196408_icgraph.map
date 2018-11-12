@@ -1,0 +1,6 @@
+<map id="async::make_task" name="async::make_task">
+<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#a4d6f70458603442a6cb122fe70fb0772" title="async::when_all" alt="" coords="185,5,302,31"/>
+<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#a8c0413ec8c6a301f882242ce2144eb11" title="async::when_any" alt="" coords="181,55,306,80"/>
+<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#a1e08f18c0a43e6c5166a3aa3c113a067" title="async::when_all" alt="" coords="358,5,474,31"/>
+<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#a568a6f7f18ae4a00dacd05ddbb0ce215" title="async::when_any" alt="" coords="354,55,478,80"/>
+</map>

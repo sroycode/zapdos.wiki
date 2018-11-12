@@ -1,0 +1,5 @@
+<map id="cpr::Authentication::GetAuthString" name="cpr::Authentication::GetAuthString">
+<area shape="rect" id="node2" href="$d7/db8/classcpr_1_1Digest.html#af3f2d54cd78363f65182314f36ee82b6" title="cpr::Digest::GetAuthString" alt="" coords="185,12,361,37"/>
+<area shape="rect" id="node4" href="$d2/d80/classcpr_1_1Session_1_1Impl.html#a328162dc00e1a1f844f6f8c01eb9572f" title="cpr::Session::Impl\l::SetAuth" alt="" coords="210,61,337,100"/>
+<area shape="rect" id="node3" href="$d2/d80/classcpr_1_1Session_1_1Impl.html#ab19d3ca027aea1913350ff8ade1b4afa" title="cpr::Session::Impl\l::SetDigest" alt="" coords="409,5,537,44"/>
+</map>

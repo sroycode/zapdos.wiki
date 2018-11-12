@@ -1,0 +1,9 @@
+<map id="async::to_partitioner" name="async::to_partitioner">
+<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#ab2674c045a6d36f4db66d185f1f80f15" title="async::parallel_for" alt="" coords="200,61,329,87"/>
+<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#acc5584d9fafcca0b48386d07a5902d6e" title="async::parallel_map\l_reduce" alt="" coords="195,117,335,156"/>
+<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#ad22a48e2e7f02b10309b3f9d30f128ce" title="async::parallel_for" alt="" coords="399,5,529,31"/>
+<area shape="rect" id="node4" href="$d2/d30/classzpds_1_1work_1_1WorkServer.html#a46ddb7fe9af7c6396d1f01e1c747a5b1" title="zpds::work::WorkServer\l::init" alt="" coords="383,55,545,93"/>
+<area shape="rect" id="node6" href="$dc/dfd/namespaceasync.html#aaa74225485ae63dfa8c82bb3a066a439" title="async::parallel_map\l_reduce" alt="" coords="394,117,534,156"/>
+<area shape="rect" id="node7" href="$dc/dfd/namespaceasync.html#ac0fcdd16d6c4dda47b54e5b918377a5b" title="async::parallel_reduce" alt="" coords="387,180,541,205"/>
+<area shape="rect" id="node8" href="$dc/dfd/namespaceasync.html#a6b4f087440c448e88765ee18531ea9f9" title="async::parallel_reduce" alt="" coords="593,180,748,205"/>
+</map>

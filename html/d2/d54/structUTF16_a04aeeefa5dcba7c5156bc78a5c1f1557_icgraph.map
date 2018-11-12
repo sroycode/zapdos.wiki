@@ -1,0 +1,14 @@
+<map id="UTF16::RAPIDJSON_STATIC_ASSERT" name="UTF16::RAPIDJSON_STATIC_ASSERT">
+<area shape="rect" id="node2" href="$d2/d54/structUTF16.html#a9d8ded01244e30d037c4afa10ee2b30e" title="UTF16::Encode" alt="" coords="273,5,388,31"/>
+<area shape="rect" id="node3" href="$d2/d54/structUTF16.html#aa67661e756c273871b574e7133b7fc63" title="UTF16::EncodeUnsafe" alt="" coords="252,55,409,80"/>
+<area shape="rect" id="node4" href="$d2/d54/structUTF16.html#a124c79dfd9f9b4c3fb65bd55ba17b4be" title="UTF16::Decode" alt="" coords="273,104,388,129"/>
+<area shape="rect" id="node5" href="$d2/d54/structUTF16.html#a7516184ed5dce10c0e7895bec124d97d" title="UTF16::Validate" alt="" coords="272,153,389,179"/>
+<area shape="rect" id="node6" href="$d6/dda/structUTF16LE.html#ab1d5f43903815155796733f76b21deea" title="UTF16LE::TakeBOM" alt="" coords="458,229,602,255"/>
+<area shape="rect" id="node7" href="$d6/dda/structUTF16LE.html#a5927b3d75ff9ce02056d827c14bd0160" title="UTF16LE::Take" alt="" coords="273,255,387,280"/>
+<area shape="rect" id="node8" href="$d6/dda/structUTF16LE.html#a6bfd05f8cac35c1594c7fce47009f198" title="UTF16LE::PutBOM" alt="" coords="262,304,399,329"/>
+<area shape="rect" id="node9" href="$d6/dda/structUTF16LE.html#ac018cc43a1dba5a6ca232bd9a257072c" title="UTF16LE::Put" alt="" coords="278,353,383,379"/>
+<area shape="rect" id="node10" href="$d1/d9f/structUTF16BE.html#a5d5184a373149c69b4b8baf8507f9591" title="UTF16BE::TakeBOM" alt="" coords="457,429,603,455"/>
+<area shape="rect" id="node11" href="$d1/d9f/structUTF16BE.html#a671ca76d54f45aa5f62eb86c4e69738a" title="UTF16BE::Take" alt="" coords="273,455,388,480"/>
+<area shape="rect" id="node12" href="$d1/d9f/structUTF16BE.html#ae109dda1ad7955049589885ea5a13652" title="UTF16BE::PutBOM" alt="" coords="262,504,399,529"/>
+<area shape="rect" id="node13" href="$d1/d9f/structUTF16BE.html#ab0f964c3ec9ac6cc47f2875ae112dbfe" title="UTF16BE::Put" alt="" coords="277,553,384,579"/>
+</map>

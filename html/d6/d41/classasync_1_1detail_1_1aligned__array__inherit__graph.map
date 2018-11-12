@@ -1,0 +1,4 @@
+<map id="async::detail::aligned_array&lt; T, Align &gt;" name="async::detail::aligned_array&lt; T, Align &gt;">
+<area shape="rect" id="node2" href="$d5/d3c/classasync_1_1detail_1_1aligned__array.html" title="{async::detail::aligned\l_array\&lt; void *, LIBASYNC\l_CACHELINE_SIZE \&gt;\n|&#45; length\l&#45; ptr\l|+ aligned_array()\l+ aligned_array()\l+ aligned_array()\l+ aligned_array()\l+ operator=()\l+ operator=()\l+ ~aligned_array()\l+ operator[]()\l+ size()\l+ get()\l+ operator bool()\l}" alt="" coords="5,313,183,560"/>
+<area shape="rect" id="node3" href="$d5/d3c/classasync_1_1detail_1_1aligned__array.html" title="{async::detail::aligned\l_array\&lt; async::detail\l::thread_data_t \&gt;\n|&#45; length\l&#45; ptr\l|+ aligned_array()\l+ aligned_array()\l+ aligned_array()\l+ aligned_array()\l+ operator=()\l+ operator=()\l+ ~aligned_array()\l+ operator[]()\l+ size()\l+ get()\l+ operator bool()\l}" alt="" coords="206,313,352,560"/>
+</map>

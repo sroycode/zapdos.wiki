@@ -1,0 +1,9 @@
+<map id="async::parallel_map_reduce" name="async::parallel_map_reduce">
+<area shape="rect" id="node2" href="$dc/dfd/namespaceasync.html#acc5584d9fafcca0b48386d07a5902d6e" title="async::parallel_map\l_reduce" alt="" coords="193,33,333,72"/>
+<area shape="rect" id="node6" href="$dc/dfd/namespaceasync.html#a4ac8d62aa327fea5d56a262b7ef7c197" title="async::make_range" alt="" coords="194,96,332,121"/>
+<area shape="rect" id="node7" href="$d0/d2c/classasync_1_1range.html#a54434c252e17e4d052f673c4d2bcb1bf" title="async::range::begin" alt="" coords="194,145,332,171"/>
+<area shape="rect" id="node8" href="$d0/d2c/classasync_1_1range.html#a0d792ddbb7b8d88d648641cbd0aca2d3" title="async::range::end" alt="" coords="200,195,327,220"/>
+<area shape="rect" id="node3" href="$d8/dfb/namespaceasync_1_1detail.html#a5218a5f343a0b37abc481baee8c0584c" title="async::detail::internal\l_parallel_map_reduce" alt="" coords="381,5,534,44"/>
+<area shape="rect" id="node5" href="$dc/dfd/namespaceasync.html#a82f65a2ddc58c47529ebeaa55a88b6ec" title="async::to_partitioner" alt="" coords="387,68,528,93"/>
+<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#ae699d1d151a606b3aec399c64755380f" title="async::local_spawn" alt="" coords="582,12,719,37"/>
+</map>

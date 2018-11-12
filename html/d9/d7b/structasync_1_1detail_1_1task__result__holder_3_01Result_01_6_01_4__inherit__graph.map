@@ -1,0 +1,5 @@
+<map id="async::detail::task_result_holder&lt; Result &amp; &gt;" name="async::detail::task_result_holder&lt; Result &amp; &gt;">
+<area shape="rect" id="node2" href="$de/dd1/structasync_1_1detail_1_1task__base.html" title="{async::detail::task_base\n|+ state\l+ event_task_got_task\l+ continuations\l+ vtable\l|+ task_base()\l+ ready()\l+ run_continuation()\l+ run_continuations()\l+ add_continuation()\l+ finish()\l+ wait()\l+ operator new()\l+ operator delete()\l}" alt="" coords="13,423,177,643"/>
+<area shape="rect" id="node3" href="$df/d93/structasync_1_1detail_1_1ref__count__base.html" title="{async::detail::ref\l_count_base\&lt; task_base,\l task_base_deleter \&gt;\n|+ ref_count\l|+ ref_count_base()\l+ add_ref()\l+ remove_ref()\l+ add_ref_unlocked()\l+ is_unique_ref()\l}" alt="" coords="8,220,182,373"/>
+<area shape="rect" id="node4" href="$df/d93/structasync_1_1detail_1_1ref__count__base.html" title="{async::detail::ref\l_count_base\&lt; T, Deleter \&gt;\n|+ ref_count\l|+ ref_count_base()\l+ add_ref()\l+ remove_ref()\l+ add_ref_unlocked()\l+ is_unique_ref()\l}" alt="" coords="6,5,184,145"/>
+</map>

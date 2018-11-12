@@ -1,0 +1,5 @@
+<map id="zpds::hrpc::SyncServer::CompareLog" name="zpds::hrpc::SyncServer::CompareLog">
+<area shape="rect" id="node2" href="$d1/d7d/classzpds_1_1hrpc_1_1HrpcClient.html#adc61a466b8d3661df4f3bd5fd78aa26d" title="zpds::hrpc::HrpcClient\l::SendToRemote" alt="" coords="216,5,368,44"/>
+<area shape="rect" id="node3" href="$d7/dcf/classzpds_1_1store_1_1StoreTrans.html#a2c60930b2deb05551dd2e1e18822cac5" title="zpds::store::StoreTrans\l::ReadOne" alt="" coords="212,68,372,107"/>
+<area shape="rect" id="node4" href="$d8/d65/classzpds_1_1store_1_1StoreBase.html#a8e5c64cee6d5e4d27ca7c96f21860a65" title="zpds::store::StoreBase\l::EncodePrimaryKey" alt="" coords="420,68,576,107"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="async::detail::task_result::cancel_base" name="async::detail::task_result::cancel_base">
+<area shape="rect" id="node2" href="$d6/d01/structasync_1_1detail_1_1task__func.html#ade0db29d23c7077abff16c879f8c0c7e" title="async::detail::task\l_func\&lt; Sched, async\l::detail::root_exec_func,\l internal_result \&gt;::cancel" alt="" coords="198,5,364,71"/>
+<area shape="rect" id="node3" href="$d8/d76/structasync_1_1detail_1_1unwrapped__func.html#a4ceb3fe4428369c7d36085c65c8bf29f" title="async::detail::unwrapped\l_func::operator()" alt="" coords="197,95,366,133"/>
+</map>

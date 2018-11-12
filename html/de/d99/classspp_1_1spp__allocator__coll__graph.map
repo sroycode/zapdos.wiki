@@ -1,0 +1,6 @@
+<map id="spp::spp_allocator&lt; T &gt;" name="spp::spp_allocator&lt; T &gt;">
+<area shape="rect" id="node2" href="$d5/d38/classspp__sptr.html" title="{spp_sptr\&lt; spp::MSpace \&gt;\n||+ spp_sptr()\l+ spp_sptr()\l+ spp_sptr()\l+ spp_sptr()\l+ operator=()\l+ operator=()\l+ ~spp_sptr()\l+ get()\l+ swap()\l+ reset()\l+ operator&#45;\&gt;()\l+ operator!()\l}" alt="" coords="34,488,207,708"/>
+<area shape="rect" id="node3" href="$df/d7e/structspp_1_1MSpace.html" title="{spp::MSpace\n|+ _sp\l|+ MSpace()\l+ ~MSpace()\l}" alt="" coords="8,273,107,360"/>
+<area shape="rect" id="node4" href="$d3/d6d/classspp__rc.html" title="{spp_rc\n|&#45; _cnt\l|+ spp_rc()\l+ spp_rc()\l+ increment()\l+ decrement()\l+ count()\l# ~spp_rc()\l}" alt="" coords="5,5,110,145"/>
+<area shape="rect" id="node5" href="$d5/d38/classspp__sptr.html" title="{spp_sptr\&lt; T \&gt;\n||+ spp_sptr()\l+ spp_sptr()\l+ spp_sptr()\l+ spp_sptr()\l+ operator=()\l+ ~spp_sptr()\l+ operator=()\l+ get()\l+ swap()\l+ reset()\l+ operator&#45;\&gt;()\l+ operator!()\l}" alt="" coords="131,207,235,427"/>
+</map>

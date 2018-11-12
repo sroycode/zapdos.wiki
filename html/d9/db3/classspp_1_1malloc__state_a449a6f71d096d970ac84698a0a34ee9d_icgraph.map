@@ -1,0 +1,23 @@
+<map id="spp::malloc_state::mark_inuse_foot" name="spp::malloc_state::mark_inuse_foot">
+<area shape="rect" id="node2" href="$d9/db3/classspp_1_1malloc__state.html#acc10c17a933c4493e881786e6ca76e4b" title="spp::malloc_state::\lset_inuse" alt="" coords="197,107,329,145"/>
+<area shape="rect" id="node8" href="$d9/db3/classspp_1_1malloc__state.html#a4ef9d430972bff69e110c83ed3b54005" title="spp::malloc_state::\lset_inuse_and_pinuse" alt="" coords="186,235,341,273"/>
+<area shape="rect" id="node17" href="$d9/db3/classspp_1_1malloc__state.html#a36c7ca782ffd096ce31a2b3d8a698bc6" title="spp::malloc_state::\lset_size_and_pinuse\l_of_inuse_chunk" alt="" coords="190,373,337,425"/>
+<area shape="rect" id="node21" href="$d9/db3/classspp_1_1malloc__state.html#a393046203ea7a72c485f09670e178001" title="spp::malloc_state::\lmmap_alloc" alt="" coords="197,553,329,592"/>
+<area shape="rect" id="node22" href="$d9/db3/classspp_1_1malloc__state.html#a18ac792ffea15c138e6e8c939678ef9e" title="spp::malloc_state::\lmmap_resize" alt="" coords="197,19,329,57"/>
+<area shape="rect" id="node3" href="$d9/db3/classspp_1_1malloc__state.html#a5a067b16f5d28b425138921634b389d4" title="spp::malloc_state::\ltry_realloc_chunk" alt="" coords="389,5,521,44"/>
+<area shape="rect" id="node6" href="$d9/db3/classspp_1_1malloc__state.html#a2bc26a09f2678723c01ea4be6f93c2f6" title="spp::malloc_state::\linternal_memalign" alt="" coords="1316,157,1448,196"/>
+<area shape="rect" id="node7" href="$d9/db3/classspp_1_1malloc__state.html#ac24182cd5c6c13ca387edbc8a1e4c179" title="spp::malloc_state::\linternal_bulk_free" alt="" coords="389,120,521,159"/>
+<area shape="rect" id="node4" href="$d1/d8d/namespacespp.html#a052e99d014bfd106bd7dfaa9f080909b" title="spp::mspace_realloc" alt="" coords="1121,19,1265,44"/>
+<area shape="rect" id="node5" href="$dd/d43/classspp_1_1spp__allocator.html#aadc82769b68b3261f1f11c6d88f402a6" title="spp::spp_allocator\l::reallocate" alt="" coords="1317,12,1447,51"/>
+<area shape="rect" id="node9" href="$d9/db3/classspp_1_1malloc__state.html#af391828d683383b0264f21024bffbda2" title="spp::malloc_state::\ltmalloc_large" alt="" coords="389,297,521,336"/>
+<area shape="rect" id="node10" href="$d9/db3/classspp_1_1malloc__state.html#a6c02c6c88aad2a19d9bb685615a27524" title="spp::malloc_state::\l_malloc" alt="" coords="750,268,882,307"/>
+<area shape="rect" id="node16" href="$d9/db3/classspp_1_1malloc__state.html#a7e3df38d2d95e3a0a6610b546bf5562e" title="spp::malloc_state::\ltmalloc_small" alt="" coords="389,235,521,273"/>
+<area shape="rect" id="node11" href="$d1/d8d/namespacespp.html#acfe07dadf48ebe9a83664ee8e8d9fb08" title="spp::mspace_malloc" alt="" coords="930,248,1073,273"/>
+<area shape="rect" id="node12" href="$dd/d43/classspp_1_1spp__allocator.html#adf48575cf452ef23c813d61079a46df8" title="spp::spp_allocator\l::allocate" alt="" coords="1128,291,1258,329"/>
+<area shape="rect" id="node13" href="$d9/db3/classspp_1_1malloc__state.html#af91f59ed2adf8f6b4626a00bcdca402c" title="spp::malloc_state::\linternal_malloc" alt="" coords="1127,228,1259,267"/>
+<area shape="rect" id="node14" href="$d9/db3/classspp_1_1malloc__state.html#a8a02edd5571fbdd2af38963209094ac9" title="spp::malloc_state::\lialloc" alt="" coords="1316,399,1448,437"/>
+<area shape="rect" id="node15" href="$d1/d8d/namespacespp.html#a9a9476d3e3c101c59e6036f61da67aca" title="spp::mspace_calloc" alt="" coords="1313,235,1451,260"/>
+<area shape="rect" id="node18" href="$d9/db3/classspp_1_1malloc__state.html#a36ebcc95e0e66c7e6b3186a5ef0cc56d" title="spp::malloc_state::\lprepend_alloc" alt="" coords="389,525,521,564"/>
+<area shape="rect" id="node19" href="$d9/db3/classspp_1_1malloc__state.html#a439998e8956b1201079f4e2f9e2f1e6d" title="spp::malloc_state::\lsys_alloc" alt="" coords="569,463,702,501"/>
+<area shape="rect" id="node20" href="$d9/db3/classspp_1_1malloc__state.html#a152077d1dcf9bacd7772145a7c21802d" title="spp::malloc_state::\ladd_segment" alt="" coords="389,463,521,501"/>
+</map>

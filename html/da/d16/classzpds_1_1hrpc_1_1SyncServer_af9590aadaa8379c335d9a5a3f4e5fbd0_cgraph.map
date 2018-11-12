@@ -1,0 +1,5 @@
+<map id="zpds::hrpc::SyncServer::SyncFirst" name="zpds::hrpc::SyncServer::SyncFirst">
+<area shape="rect" id="node2" href="$d1/d7d/classzpds_1_1hrpc_1_1HrpcClient.html#adc61a466b8d3661df4f3bd5fd78aa26d" title="zpds::hrpc::HrpcClient\l::SendToRemote" alt="" coords="226,5,379,44"/>
+<area shape="rect" id="node3" href="$d7/dcf/classzpds_1_1store_1_1StoreTrans.html#abcc21a6b1faac880c58bdd452e5669e0" title="zpds::store::StoreTrans\l::Commit" alt="" coords="223,68,382,107"/>
+<area shape="rect" id="node4" href="$de/de7/classzpds_1_1hrpc_1_1RemoteKeeper.html#a75db0ad54211aed0823efc8d75fcb1c0" title="zpds::hrpc::RemoteKeeper\l::SetHosts" alt="" coords="212,131,392,169"/>
+</map>

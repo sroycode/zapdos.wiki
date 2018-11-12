@@ -1,0 +1,5 @@
+<map id="async::task::get" name="async::task::get">
+<area shape="rect" id="node2" href="$d8/dfb/classasync_1_1detail_1_1basic__task.html#a653dafe5aed496734fb4114e1a9c79a4" title="async::detail::basic\l_task::get_internal" alt="" coords="167,5,301,44"/>
+<area shape="rect" id="node3" href="$d8/dfb/namespaceasync_1_1detail.html#a2e9d4abaed28b848cfeb012d5fbffb41" title="async::detail::fake\l_void_to_void" alt="" coords="170,68,298,107"/>
+<area shape="rect" id="node4" href="$d6/db6/classasync_1_1detail_1_1ref__count__ptr.html#a0c851f69da68b2de3c01efb8c38ee266" title="async::detail::ref\l_count_ptr::get" alt="" coords="175,131,294,169"/>
+</map>

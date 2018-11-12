@@ -1,0 +1,5 @@
+<map id="PrettyWriter::WriteIndent" name="PrettyWriter::WriteIndent">
+<area shape="rect" id="node2" href="$d2/d33/filewritestream_8h.html#a5c9b0f0e6249be2acf7f3505c295c132" title="Implement specialized version of PutN() with memset() for better performance. " alt="" coords="220,5,271,31"/>
+<area shape="rect" id="node3" href="$db/d85/classFileWriteStream.html#ad9ec108b24316a2c1c83c6ddc75d308a" title="FileWriteStream::PutN" alt="" coords="319,5,473,31"/>
+<area shape="rect" id="node4" href="$db/d85/classFileWriteStream.html#a939fbf183ba36464c5e0837df4329d37" title="FileWriteStream::Flush" alt="" coords="521,5,678,31"/>
+</map>

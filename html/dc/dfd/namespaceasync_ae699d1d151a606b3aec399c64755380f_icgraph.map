@@ -1,0 +1,12 @@
+<map id="async::local_spawn" name="async::local_spawn">
+<area shape="rect" id="node2" href="$d8/dfb/namespaceasync_1_1detail.html#a73bbc372c0d707391c711068c9f6bdcd" title="async::detail::internal\l_parallel_for" alt="" coords="194,39,340,77"/>
+<area shape="rect" id="node6" href="$d6/d78/structasync_1_1detail_1_1parallel__invoke__internal.html#ac9d55479a05fdb3d6657abc93fba04c5" title="async::detail::parallel\l_invoke_internal::run" alt="" coords="194,101,340,140"/>
+<area shape="rect" id="node7" href="$d8/dfb/namespaceasync_1_1detail.html#a5218a5f343a0b37abc481baee8c0584c" title="async::detail::internal\l_parallel_map_reduce" alt="" coords="190,164,344,203"/>
+<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#ab2674c045a6d36f4db66d185f1f80f15" title="async::parallel_for" alt="" coords="397,45,526,71"/>
+<area shape="rect" id="node4" href="$dc/dfd/namespaceasync.html#ad22a48e2e7f02b10309b3f9d30f128ce" title="async::parallel_for" alt="" coords="596,5,726,31"/>
+<area shape="rect" id="node5" href="$d2/d30/classzpds_1_1work_1_1WorkServer.html#a46ddb7fe9af7c6396d1f01e1c747a5b1" title="zpds::work::WorkServer\l::init" alt="" coords="579,55,742,93"/>
+<area shape="rect" id="node8" href="$dc/dfd/namespaceasync.html#acc5584d9fafcca0b48386d07a5902d6e" title="async::parallel_map\l_reduce" alt="" coords="392,164,531,203"/>
+<area shape="rect" id="node9" href="$dc/dfd/namespaceasync.html#aaa74225485ae63dfa8c82bb3a066a439" title="async::parallel_map\l_reduce" alt="" coords="591,132,731,171"/>
+<area shape="rect" id="node10" href="$dc/dfd/namespaceasync.html#ac0fcdd16d6c4dda47b54e5b918377a5b" title="async::parallel_reduce" alt="" coords="583,195,738,220"/>
+<area shape="rect" id="node11" href="$dc/dfd/namespaceasync.html#a6b4f087440c448e88765ee18531ea9f9" title="async::parallel_reduce" alt="" coords="790,195,945,220"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="async::detail::continuation_exec_func&lt; Sched, Parent, Result, Func, ValueCont, Unwrap &gt;" name="async::detail::continuation_exec_func&lt; Sched, Parent, Result, Func, ValueCont, Unwrap &gt;">
+<area shape="rect" id="node2" href="$d5/df2/structasync_1_1detail_1_1func__base.html" title="{async::detail::func\l_base\&lt; Func \&gt;\n||+ func_base()\l+ get_func()\l}" alt="" coords="36,301,164,401"/>
+<area shape="rect" id="node4" href="$d5/df2/structasync_1_1detail_1_1func__base.html" title="{async::detail::func\l_base\&lt; Func, typename \&gt;\n||+ func_base()\l+ get_func()\l}" alt="" coords="140,140,316,240"/>
+</map>

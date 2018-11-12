@@ -1,0 +1,11 @@
+<map id="async::detail::generic_wait_handler" name="async::detail::generic_wait_handler">
+<area shape="rect" id="node2" href="$dd/daa/classasync_1_1task__wait__handle.html#a74f3c0400d3b59ab7090d52dae5a07ae" title="async::task_wait_handle\l::on_finish" alt="" coords="200,27,367,65"/>
+<area shape="rect" id="node9" href="$d2/d82/classasync_1_1detail_1_1task__wait__event.html#af7ffc90c8f10307951216809587d39f7" title="async::detail::task\l_wait_event::signal" alt="" coords="216,89,351,128"/>
+<area shape="rect" id="node10" href="$d2/d82/classasync_1_1detail_1_1task__wait__event.html#a012d5fe9fceefacac54c40f26034bf31" title="async::detail::task\l_wait_event::wait" alt="" coords="220,152,347,191"/>
+<area shape="rect" id="node3" href="$dc/dfd/namespaceasync.html#a06514e97b805e4d00687e3679347fcc6" title="async::inline_scheduler" alt="" coords="418,5,578,31"/>
+<area shape="rect" id="node4" href="$de/dd1/structasync_1_1detail_1_1task__base.html#a26532bb9fe5fd4bcd254f2a7c1b9f59a" title="async::detail::task\l_base::add_continuation" alt="" coords="415,55,581,93"/>
+<area shape="rect" id="node5" href="$d8/dfb/namespaceasync_1_1detail.html#ad3e2e62536fcb369fb6f6a1ab615fe2d" title="async::detail::is_finished" alt="" coords="634,33,799,59"/>
+<area shape="rect" id="node6" href="$d6/d2b/classasync_1_1detail_1_1continuation__vector.html#ac9fd053e9a169fca75dab97609b8baa2" title="async::detail::continuation\l_vector::try_add" alt="" coords="629,83,804,121"/>
+<area shape="rect" id="node7" href="$de/de3/classasync_1_1detail_1_1compressed__ptr.html#ac083198ac7495c04cfdcec6d392c5115" title="async::detail::compressed\l_ptr::get_flags" alt="" coords="852,51,1027,89"/>
+<area shape="rect" id="node8" href="$de/de3/classasync_1_1detail_1_1compressed__ptr.html#ae49eb635cbc31b9b3657a3a7bb993fe9" title="async::detail::compressed\l_ptr::get_ptr" alt="" coords="852,113,1027,152"/>
+</map>

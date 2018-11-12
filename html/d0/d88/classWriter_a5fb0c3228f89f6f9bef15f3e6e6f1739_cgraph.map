@@ -1,0 +1,7 @@
+<map id="Writer::Uint" name="Writer::Uint">
+<area shape="rect" id="node2" href="$d0/d88/classWriter.html#a1fc40f8b9f3abc2548c0c5782ce1755d" title="Writer::Prefix" alt="" coords="152,5,251,31"/>
+<area shape="rect" id="node3" href="$d0/d88/classWriter.html#adc1cadbabc309d31f19cf7463251d879" title="Writer::EndValue" alt="" coords="141,55,262,80"/>
+<area shape="rect" id="node4" href="$d0/d88/classWriter.html#a2861227e93707d1478d2cf56644dca3b" title="Writer::WriteUint" alt="" coords="142,104,261,129"/>
+<area shape="rect" id="node5" href="$d8/d95/stream_8h.html#aa817b00a466bb84d96c5de1616436c95" title="Reserve n characters for writing to a stream. " alt="" coords="310,79,401,104"/>
+<area shape="rect" id="node6" href="$de/d06/encodings_8h.html#ad57ba7f2912c5509924b69dec7db4396" title="Write character to a stream, presuming buffer is reserved. " alt="" coords="314,128,397,153"/>
+</map>

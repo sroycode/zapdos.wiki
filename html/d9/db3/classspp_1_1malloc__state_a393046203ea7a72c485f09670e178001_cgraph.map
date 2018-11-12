@@ -1,0 +1,8 @@
+<map id="spp::malloc_state::mmap_alloc" name="spp::malloc_state::mmap_alloc">
+<area shape="rect" id="node2" href="$d0/d9b/spp__dlalloc_8h.html#a5b6b34de456c2d431ff7aabb7df27e0c" title="align_offset" alt="" coords="232,5,321,31"/>
+<area shape="rect" id="node3" href="$d1/d8d/namespacespp.html#a86b50bffa696a42c61e0e82b71fbb3ed" title="spp::chunk2mem" alt="" coords="215,55,338,80"/>
+<area shape="rect" id="node4" href="$d9/db3/classspp_1_1malloc__state.html#a449a6f71d096d970ac84698a0a34ee9d" title="spp::malloc_state::\lmark_inuse_foot" alt="" coords="210,104,342,143"/>
+<area shape="rect" id="node5" href="$d3/de5/structspp_1_1malloc__chunk__header.html#a98823660a56ed72d24b32ac957e1de4f" title="spp::malloc_chunk_header\l::chunk_plus_offset" alt="" coords="186,167,367,205"/>
+<area shape="rect" id="node6" href="$d0/d9b/spp__dlalloc_8h.html#abcd1b3b6a91701f735a2eb1d4da2f824" title="spp_is_aligned" alt="" coords="221,229,331,255"/>
+<area shape="rect" id="node7" href="$d9/db3/classspp_1_1malloc__state.html#aa2d94fb4ce8627bd545742fc653f258f" title="spp::malloc_state::\lcheck_mmapped_chunk" alt="" coords="193,279,359,317"/>
+</map>
