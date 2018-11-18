@@ -1,13 +1,13 @@
 # Welcome to Zapdos Wiki
 
-[ Introduction ](README.md)
+[ Introduction ](README)
 
-[ Compiling ](README.COMPILE.md)
+[ Compiling ](README.COMPILE)
 
-[ Config file Parameters ](README.CONFIG.md)
+[ Config file Parameters ](README.CONFIG)
 
-[ Using Docker ](README.DOCKER.md)
+[ Using Docker ](README.DOCKER)
 
-[ Replication  ](README.REPLICATION.md)
+[ Replication  ](README.REPLICATION)
 
-[ Search Rule settings by Profile ](README.RULES.md)
+[ Search Rule settings by Profile ](README.RULES)
